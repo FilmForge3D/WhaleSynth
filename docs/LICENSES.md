@@ -1,6 +1,6 @@
 # Lizenzen
 
-Walsynth steht unter der **GNU Affero General Public License v3.0 oder neuer** (`AGPL-3.0-or-later`), Volltext in [`../LICENSE`](../LICENSE). Grund: JUCE wird unter AGPLv3 genutzt.
+Walsynth steht unter der **GNU Affero General Public License v3.0 oder neuer** (`AGPL-3.0-or-later`), Volltext in [`../LICENSE.md`](../LICENSE.md). Grund: JUCE wird unter AGPLv3 genutzt.
 
 Alle Abhängigkeiten werden per FetchContent geladen, die Pins stehen in [`../cmake/Dependencies.cmake`](../cmake/Dependencies.cmake). Geprüft am 2026-12-01 an den Quellen im Build-Verzeichnis.
 

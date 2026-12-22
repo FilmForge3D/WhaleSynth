@@ -12,7 +12,7 @@ Version 0.1.0 ist ein erster Build zum Ausprobieren. Ein Plugin mit derselben Kl
 
 **Linux (x64):** das `tar.gz` entpacken und `Walsynth Autoplayer` starten. Es braucht glibc 2.35 oder neuer, also etwa Ubuntu ab 22.04 oder Debian ab 12. Dieses Paket ist gebaut und automatisch getestet, aber noch nicht von Hand ausprobiert. Rückmeldungen sind willkommen.
 
-Tiere aus dem Regal in die Szene ziehen; je weiter rechts, desto ferner klingen sie. Alles Weitere steht in der [Anleitung](docs/autoplayer-anleitung.txt), die auch im Paket liegt.
+Tiere aus dem Regal in die Szene ziehen; je weiter rechts, desto ferner klingen sie. Alles Weitere steht in der [Anleitung](docs/autoplayer-anleitung.md), die auch im Paket liegt.
 
 | Szene | Wer singt |
 |---|---|
@@ -72,4 +72,4 @@ Gleicher Seed ergibt denselben Gesang. `--profile` nimmt auch den Pfad zu einer 
 
 ## Lizenz
 
-AGPL-3.0-or-later, Volltext in [LICENSE](LICENSE). Abhängigkeiten und ihre Lizenzen stehen in [docs/LICENSES.md](docs/LICENSES.md).
+AGPL-3.0-or-later, Volltext in [LICENSE](LICENSE.md). Abhängigkeiten und ihre Lizenzen stehen in [docs/LICENSES.md](docs/LICENSES.md).

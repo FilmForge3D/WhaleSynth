@@ -4,11 +4,11 @@
 # Only this component is packed; the dependencies bring install rules of their own.
 set(_component autoplayer)
 install(TARGETS walsynth_autoplayer RUNTIME DESTINATION . COMPONENT ${_component})
-install(FILES docs/autoplayer-anleitung.txt DESTINATION . RENAME LIESMICH.txt COMPONENT ${_component})
-install(FILES LICENSE DESTINATION . RENAME LICENSE.txt COMPONENT ${_component})
+install(FILES docs/autoplayer-anleitung.md DESTINATION . RENAME LIESMICH.md COMPONENT ${_component})
+install(FILES LICENSE.md DESTINATION . COMPONENT ${_component})
 install(FILES docs/LICENSES.md DESTINATION licenses COMPONENT ${_component})
 install(FILES "${juce_SOURCE_DIR}/LICENSE.md" DESTINATION licenses RENAME JUCE.md COMPONENT ${_component})
-install(FILES "${nlohmann_json_SOURCE_DIR}/LICENSE.MIT" DESTINATION licenses RENAME nlohmann-json.txt COMPONENT ${_component})
+install(FILES "${nlohmann_json_SOURCE_DIR}/LICENSE.MIT" DESTINATION licenses RENAME nlohmann-json.md COMPONENT ${_component})
 
 set(CPACK_PACKAGE_NAME "Walsynth-Autoplayer")
 set(CPACK_PACKAGE_VENDOR "OtterTech")
