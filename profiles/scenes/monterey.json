@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "monterey",
+  "name": "Bucht von Monterey",
+  "seed": 26,
+  "levelDb": 0,
+  "groups": [
+    {"profile": "gray", "count": 2, "distance": 0.2},
+    {"profile": "humpback", "count": 2, "distance": 0.4},
+    {"profile": "blue", "count": 1, "distance": 0.75},
+    {"profile": "dolphin", "count": 4, "distance": 0.1}
+  ],
+  "controls": {"whales": 0.5, "ocean": 0.5, "bubbles": 0.45, "wind": 0.45, "activity": 0.5, "weather": 0.12},
+  "microphones": {
+    "fadeS": 0.6,
+    "water": {"on": true, "ambienceDb": 0},
+    "air": {"on": true, "ambienceDb": 0}
+  }
+}

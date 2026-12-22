@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "id": "dolphin",
+  "name": "Delfin",
+  "category": "toothed",
+  "groupDistance": 0.07,
+  "displayDepthM": 10,
+  "species": {
+    "pitchRangeHz": [100, 20000],
+    "audibleOctaves": 0,
+    "defaults": {
+      "spectrum": {"partials": 3, "tiltDbPerOctave": -18.0, "subHalf": 0.0, "microFmCents": 4.0},
+      "envelope": {"attackS": 0.02, "releaseS": 0.05},
+      "noise": {"level": 0.0},
+      "pulse": {"depth": 0.0},
+      "formants": {"amount": 0.0}
+    }
+  },
+  "units": [
+    {
+      "id": "signature",
+      "contour": {"baseHz": 8000, "durationS": 1.15, "jitter": 0.006, "points": [[0, 0.43, "linear"], [0.28, 5.98, "linear"], [0.5, 9.69, "bezier"], [0.7, 10.88, "bezier"], [1, 11.45, "linear"]], "repeat": 3, "repeatGap": 0.12},
+      "spectrum": {"partials": 2, "harmonicLevelsDb": [0, -40], "microFmCents": 20.0, "course": {"levelDb": [[0, -1.3]]}},
+      "excitation": {"amount": 0.7, "weightsFit": [0.85, 0, 0.15], "blend": [0, 0], "weightSpread": 0.1, "mixing": "sum", "weightsEqual": [0.85, 0, 0.15]},
+      "noise": {"level": 0.15, "color": "pink", "bandLimited": true, "bandQuality": 2.0, "bandRatio": 1.0, "bandOrder": 3, "followsPitch": true},
+      "variation": {"durationPercent": 10, "pitchSemitones": 1.0, "glidePercent": 10}
+    },
+    {
+      "id": "whistle_fall",
+      "contour": {"baseHz": 10380, "durationS": 0.65, "jitter": 0.002, "points": [[0.0, 0.0, "exponential"], [0.025, -0.64, "exponential"], [0.057, 0.99, "exponential"], [0.074, 0.88, "exponential"], [0.164, -2.86, "exponential"], [0.508, -8.44, "exponential"], [0.68, -15.56, "exponential"], [0.746, -17.29, "exponential"], [0.762, -16.37, "exponential"], [0.77, -18.02, "exponential"], [0.811, -18.53, "exponential"], [0.82, -16.76, "exponential"], [0.877, -16.97, "exponential"], [0.893, -15.47, "exponential"], [0.902, -17.11, "exponential"], [1.0, -17.96, "exponential"]]},
+      "spectrum": {"partials": 2, "harmonicLevelsDb": [0, -32], "microFmCents": 8.0},
+      "variation": {"durationPercent": 20, "pitchSemitones": 2.0, "glidePercent": 20}
+    },
+    {
+      "id": "whistle_fall_short",
+      "contour": {"baseHz": 10450, "durationS": 0.62, "jitter": 0.002, "points": [[0.0, 0.0, "exponential"], [0.009, -0.01, "exponential"], [0.017, 0.69, "exponential"], [0.026, 0.88, "exponential"], [0.06, 0.11, "exponential"], [0.068, -0.47, "exponential"], [0.077, -0.5, "exponential"], [0.094, -1.25, "exponential"], [0.103, -2.04, "exponential"], [0.128, -2.64, "exponential"], [0.496, -6.78, "exponential"], [0.709, -8.71, "exponential"], [0.915, -10.07, "exponential"], [0.932, -9.81, "exponential"], [0.94, -8.68, "exponential"], [1.0, -9.06, "exponential"]]},
+      "spectrum": {"partials": 2, "harmonicLevelsDb": [0, -32], "microFmCents": 8.0},
+      "variation": {"durationPercent": 20, "pitchSemitones": 2.0, "glidePercent": 20}
+    },
+    {
+      "id": "whistle_u",
+      "contour": {"baseHz": 12000, "durationS": 0.83, "jitter": 0.003, "points": [[0, 0.71, "exponential"], [0.16, -3.86, "exponential"], [0.28, -6.59, "bezier"], [0.5, -7.24, "linear"], [0.62, -10.09, "bezier"], [0.66, -10.35, "bezier"], [0.78, -6.8, "linear"], [0.93, -0.44, "linear"], [1, 0.71, "exponential"]]},
+      "spectrum": {"partials": 2, "harmonicLevelsDb": [0, -32], "microFmCents": 8.0},
+      "variation": {"durationPercent": 25, "pitchSemitones": 3.0, "glidePercent": 25}
+    },
+    {
+      "id": "whistle_arch",
+      "contour": {"baseHz": 8000, "durationS": 0.5, "jitter": 0.003, "points": [[0, 0, "bezier"], [0.5, 9.7, "bezier"], [1, 2, "exponential"]]},
+      "spectrum": {"partials": 2, "harmonicLevelsDb": [0, -32], "microFmCents": 8.0},
+      "variation": {"durationPercent": 25, "pitchSemitones": 3.0, "glidePercent": 25}
+    },
+    {
+      "id": "echolocation",
+      "contour": {"baseHz": 100, "durationS": 3.0, "points": [[0, 0, "linear"], [1, 0, "linear"]]},
+      "envelope": {"attackS": 0.0, "releaseS": 0.05},
+      "clicks": {"rateHz": 25, "rateEndHz": 180, "jitter": 0.1, "centreHz": 12000, "lengthS": 0.0002, "levelDb": -10, "levelSpreadDb": 6},
+      "variation": {"durationPercent": 30}
+    },
+    {
+      "id": "buzz",
+      "contour": {"baseHz": 100, "durationS": 1.0, "points": [[0, 0, "linear"], [1, 0, "linear"]]},
+      "envelope": {"attackS": 0.0, "releaseS": 0.05},
+      "clicks": {"rateHz": 300, "rateEndHz": 550, "jitter": 0.05, "centreHz": 10000, "lengthS": 0.00015, "levelDb": -12},
+      "variation": {"durationPercent": 30}
+    },
+    {
+      "id": "click_accel",
+      "contour": {"baseHz": 100, "durationS": 3.0, "points": [[0, 0, "linear"], [1, 0, "linear"]]},
+      "envelope": {"attackS": 0.0, "releaseS": 0.05},
+      "clicks": {"rateHz": 10, "rateEndHz": 25, "jitter": 0.12, "centreHz": 8000, "lengthS": 0.0002, "levelDb": -10, "centreSpread": 0.25, "levelSpreadDb": 7},
+      "variation": {"durationPercent": 20}
+    },
+    {
+      "id": "squeal",
+      "contour": {"baseHz": 1500, "durationS": 0.7, "jitter": 0.015, "points": [[0, 0.0, "bezier"], [0.6, 18.63, "bezier"], [1, 14.17, "exponential"]]},
+      "envelope": {"attackS": 0.01, "releaseS": 0.05},
+      "spectrum": {"partials": 24, "harmonicLevelsDb": [0, -16, -28], "microFmCents": 25.0, "course": {"levelDb": [[0, -4.0]]}},
+      "excitation": {"amount": 1, "weightsFit": [0.85, 0, 0.15], "blend": [0, 0], "weightSpread": 0.1, "mixing": "sum", "weightsEqual": [0.85, 0, 0.15]},
+      "noise": {"level": 0.15, "color": "pink", "bandLimited": true, "bandQuality": 1.0, "bandRatio": 1.2, "bandOrder": 3, "followsPitch": true},
+      "variation": {"durationPercent": 25, "pitchSemitones": 3.0, "glidePercent": 25}
+    },
+    {
+      "id": "bray",
+      "contour": {"baseHz": 286, "durationS": 0.3, "jitter": 0.006, "points": [[0, -0.37, "linear"], [0.45, 0.0, "linear"], [0.7, 0.59, "bezier"], [1, 2.48, "exponential"]]},
+      "envelope": {"attackS": 0.008, "releaseS": 0.04},
+      "spectrum": {"partials": 24, "harmonicLevelsDb": [-17, -5, 0, -7, -7, -20, -10, -12, -15, -11, -10, -18]},
+      "excitation": {"amount": 1, "weightsFit": [0.6, 0, 0.4], "blend": [0, 0], "weightSpread": 0.1, "mixing": "sum", "weightsEqual": [0.6, 0, 0.4]},
+      "noise": {"level": 0.21, "color": "pink", "bandLimited": true, "bandQuality": 0.4, "bandRatio": 5.0, "bandOrder": 2, "followsPitch": true},
+      "variation": {"durationPercent": 15, "pitchSemitones": 1.5, "glidePercent": 30}
+    },
+    {
+      "id": "bray_sweep",
+      "contour": {"baseHz": 1000, "durationS": 0.085, "jitter": 0.02, "points": [[0, 6.43, "linear"], [1, -8.28, "exponential"]]},
+      "envelope": {"attackS": 0.006, "releaseS": 0.03},
+      "spectrum": {"partials": 24, "harmonicLevelsDb": [0, -16, -20, -24], "course": {"levelDb": [[0, -6.1]]}},
+      "excitation": {"amount": 1, "weightsFit": [0.85, 0, 0.15], "blend": [0, 0], "weightSpread": 0.1, "mixing": "sum", "weightsEqual": [0.85, 0, 0.15]},
+      "noise": {"level": 3.9, "color": "pink", "bandLimited": true, "bandQuality": 0.3, "bandRatio": 4.5, "bandOrder": 3, "followsPitch": true},
+      "second": {"contour": {"baseHz": 2600, "durationS": 0.085, "jitter": 0.01, "points": [[0, 4.13, "linear"], [0.6, 0.97, "exponential"], [0.8, -0.68, "linear"], [1, -1.03, "linear"]]}, "spectrum": {"partials": 24, "harmonicLevelsDb": [0], "course": {"levelDb": [[0, -20.1], [0.45, -14.1], [0.65, -6.1], [1, -6.1]]}}, "excitationAmount": 1, "levelDb": -1},
+      "variation": {"durationPercent": 20, "pitchSemitones": 2.0, "glidePercent": 20}
+    }
+  ],
+  "phrases": [
+    {"id": "signature", "units": ["signature"], "gapsS": [0.8, 2.0]},
+    { "id": "whistles", "chain": {
+        "start": [{"unit": "whistle_fall", "weight": 2}, {"unit": "whistle_fall_short", "weight": 2}, {"unit": "signature", "weight": 1}],
+        "next": {
+          "whistle_fall": [{"unit": "whistle_fall", "weight": 3}, {"unit": "whistle_fall_short", "weight": 3}, {"unit": "whistle_u", "weight": 1}, {"unit": "signature", "weight": 1}],
+          "whistle_fall_short": [{"unit": "whistle_fall", "weight": 3}, {"unit": "whistle_fall_short", "weight": 3}, {"unit": "whistle_u", "weight": 1}, {"unit": "signature", "weight": 1}],
+          "signature": [{"unit": "whistle_fall", "weight": 1}, {"unit": "whistle_fall_short", "weight": 1}, {"unit": "whistle_u", "weight": 1}],
+          "whistle_u": [{"unit": "whistle_fall", "weight": 2}, {"unit": "whistle_fall_short", "weight": 2}, {"unit": "signature", "weight": 1}]
+        },
+        "end": {"first": 0.15, "rise": 0.2}
+      }, "gapsS": [0.3, 1.2] },
+    {"id": "scan", "units": ["echolocation", "buzz"], "gapsS": [0.05, 0.3]},
+    {"id": "common_scan", "units": ["click_accel", "echolocation"], "gapsS": [0.2, 0.8]},
+    { "id": "brays", "chain": {
+        "start": [{"unit": "bray", "weight": 1}],
+        "next": {
+          "bray": [{"unit": "bray_sweep", "weight": 3}],
+          "bray_sweep": [{"unit": "bray", "weight": 3}]
+        },
+        "end": {"first": 0.15, "rise": 0.2}
+      }, "gapsS": [0.2, 0.35] },
+    { "id": "squeals", "chain": {
+        "start": [{"unit": "squeal", "weight": 1}],
+        "next": {
+          "squeal": [{"unit": "squeal", "weight": 2}]
+        },
+        "end": {"first": 0.15, "rise": 0.2}
+      }, "gapsS": [0.15, 0.6] },
+    { "id": "chorus", "chain": {
+        "start": [{"unit": "whistle_u", "weight": 1}],
+        "next": {
+          "whistle_u": [{"unit": "whistle_arch", "weight": 2}],
+          "whistle_arch": [{"unit": "squeal", "weight": 1}, {"unit": "whistle_u", "weight": 2}],
+          "squeal": [{"unit": "whistle_arch", "weight": 1}]
+        },
+        "end": {"first": 0.15, "rise": 0.2}
+      }, "gapsS": [0.02, 0.25] }
+  ],
+  "themes": [
+    {"id": "signature", "phrase": "signature", "repeat": [2, 4]},
+    {"id": "whistles", "phrase": "whistles", "repeat": [1, 2]},
+    {"id": "scan", "phrase": "scan", "repeat": [1, 2]},
+    {"id": "common_scan", "phrase": "common_scan", "repeat": [1, 1]},
+    {"id": "brays", "phrase": "brays", "repeat": [1, 2]},
+    {"id": "squeals", "phrase": "squeals", "repeat": [1, 2]},
+    {"id": "chorus", "phrase": "chorus", "repeat": [1, 2]}
+  ],
+  "song": {
+    "legato": {"share": 0.6, "dipDb": -12},
+    "order": ["scan", "signature", "scan", "whistles", "brays", "scan", "squeals", "chorus", "common_scan", "signature"],
+    "stayProbability": 0.2,
+    "pauseS": [1, 5],
+    "pauseLog": {"medianS": 2.5, "sigma": 0.6}
+  },
+  "environment": {"reverbS": 2, "noiseBed": 0.0, "noiseColor": "pink", "distance": 0.3}
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160"><title>Sonne</title>
+<defs><clipPath id="clip-sun"><circle cx="80" cy="80" r="30"/></clipPath></defs>
+<g id="sun" data-pivot="80 80">
+<circle id="halo-outer" cx="80" cy="80" r="76" fill="#f2ead2" fill-opacity=".06"/>
+<circle id="halo-inner" cx="80" cy="80" r="52" fill="#f2ead2" fill-opacity=".1"/>
+<circle id="disc" cx="80" cy="80" r="30" fill="#e8b98a"/>
+<g id="bands" clip-path="url(#clip-sun)" fill="#f2ead2" fill-opacity=".3"><path d="M40 40 L120 40 L120 88 C100 92 60 84 40 88 Z"/><path d="M40 40 L120 40 L120 74 C100 70 60 78 40 74 Z"/></g>
+<circle cx="80" cy="80" r="30" fill="none" stroke="#14202e" stroke-opacity=".32" stroke-width="1.6"/>
+</g>
+</svg>

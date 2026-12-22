@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "arctic",
+  "name": "Arktis",
+  "seed": 21,
+  "levelDb": 0,
+  "groups": [
+    {"profile": "bowhead", "count": 2, "distance": 0.45},
+    {"profile": "narwhal", "count": 3, "distance": 0.25},
+    {"profile": "beluga", "count": 3, "distance": 0.6},
+    {"profile": "seal_water", "count": 1, "distance": 0.15},
+    {"profile": "seal_air", "count": 1, "distance": 0.35}
+  ],
+  "controls": {"whales": 0.5, "ocean": 0.45, "bubbles": 0.35, "wind": 0.5, "activity": 0.5, "weather": 0.05},
+  "microphones": {
+    "fadeS": 0.6,
+    "water": {"on": true, "ambienceDb": 0},
+    "air": {"on": true, "ambienceDb": 0}
+  }
+}

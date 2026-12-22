@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" width="20" height="20"><title>Blase</title>
+<defs><clipPath id="clip-bubble"><circle cx="10" cy="10" r="8"/></clipPath></defs>
+<g id="bubble" data-pivot="10 10">
+<circle cx="10" cy="10" r="8" fill="#f2ead2" fill-opacity=".3"/>
+<g clip-path="url(#clip-bubble)"><ellipse cx="7" cy="6.5" rx="4" ry="2.6" transform="rotate(-35 7 6.5)" fill="#f2ead2" fill-opacity=".45"/></g>
+<circle cx="10" cy="10" r="8" fill="none" stroke="#14202e" stroke-opacity=".32" stroke-width="1"/>
+</g>
+</svg>

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "nightmare",
+  "name": "Albtraum",
+  "seed": 32,
+  "levelDb": -5,
+  "groups": [
+    {"profile": "sfx_nightmare", "count": 1, "distance": 0.3},
+    {"profile": "sfx_abyss", "count": 1, "distance": 0.55},
+    {"profile": "metal", "count": 1, "distance": 0.2}
+  ],
+  "controls": {"whales": 0.55, "ocean": 0.6, "bubbles": 0.2, "wind": 0.55, "activity": 0.55, "weather": 0.9},
+  "microphones": {
+    "fadeS": 0.6,
+    "water": {"on": true, "ambienceDb": 0},
+    "air": {"on": true, "ambienceDb": 0}
+  }
+}

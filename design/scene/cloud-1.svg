@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 90" width="240" height="90"><title>Wolke 1</title>
+<defs><clipPath id="clip-cloud"><path d="M14 70 C0 70 0 48 18 46 C18 30 40 24 54 34 C60 14 92 8 106 26 C118 14 146 16 152 34 C170 26 192 34 190 50 C214 48 228 70 210 70 Z"/></clipPath></defs>
+<g id="cloud" data-pivot="120 45">
+<path d="M14 70 C0 70 0 48 18 46 C18 30 40 24 54 34 C60 14 92 8 106 26 C118 14 146 16 152 34 C170 26 192 34 190 50 C214 48 228 70 210 70 Z" fill="#f2ead2"/>
+<g clip-path="url(#clip-cloud)" fill="#14202e" fill-opacity=".1"><path d="M0 52 C60 58 120 50 240 56 L240 90 L0 90 Z"/><path d="M0 62 C60 64 120 60 240 63 L240 90 L0 90 Z"/></g>
+<path d="M14 70 C0 70 0 48 18 46 C18 30 40 24 54 34 C60 14 92 8 106 26 C118 14 146 16 152 34 C170 26 192 34 190 50 C214 48 228 70 210 70 Z" fill="none" stroke="#14202e" stroke-opacity=".32" stroke-width="1.6" stroke-linejoin="round"/>
+</g>
+</svg>

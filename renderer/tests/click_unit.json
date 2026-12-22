@@ -1,0 +1,7 @@
+{
+  "id": "sperm_coda",
+  "contour": { "baseHz": 100, "durationS": 3 },
+  "envelope": { "attackS": 0.0, "releaseS": 0.1 },
+  "clicks": { "codaS": [0.2, 0.2, 0.2, 0.8], "centreHz": 4000, "lengthS": 0.002,
+              "pulses": 3, "pulseIntervalS": 0.004, "levelDb": -6 }
+}

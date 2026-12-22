@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "id": "blue",
+  "name": "Blauwal",
+  "category": "baleen",
+  "species": {
+    "pitchRangeHz": [
+      8,
+      120
+    ],
+    "audibleOctaves": 3
+  },
+  "units": [
+    {
+      "contour": {
+        "baseHz": 19.0,
+        "durationS": 15.0,
+        "jitter": 0.001,
+        "jumpHoldS": 0.15,
+        "jumpRatePerS": 0.0,
+        "jumpSemitones": 12.0,
+        "points": [
+          [
+            0.0,
+            0.0,
+            "exponential"
+          ],
+          [
+            1.0,
+            -0.5,
+            "exponential"
+          ]
+        ],
+        "vibratoDepthSemitones": 0.0,
+        "vibratoFadeS": 0.3,
+        "vibratoRateHz": 4.0
+      },
+      "envelope": {
+        "attackS": 0.3,
+        "pitchCouplingDb": 0.0,
+        "releaseS": 2.0
+      },
+      "formants": {
+        "amount": 0.0,
+        "endHz": [
+          47.0
+        ],
+        "gain": [
+          1.0
+        ],
+        "quality": 2.0,
+        "shift": 1.0,
+        "startHz": [
+          48.0
+        ]
+      },
+      "id": "call_a",
+      "noise": {
+        "bandHz": 1000.0,
+        "bandLimited": true,
+        "bandQuality": 1.5,
+        "bandRatio": 2.0,
+        "color": "pink",
+        "followsPitch": true,
+        "level": 0.0
+      },
+      "pulse": {
+        "depth": 0.44,
+        "rateEndHz": -1.0,
+        "rateHz": 1.4,
+        "shape": 0.36
+      },
+      "spectrum": {
+        "detuneCents": 1.0,
+        "drift": 0.1,
+        "harmonicLevelsDb": [
+          0.0,
+          3.0,
+          4.9,
+          0.0,
+          -3.9,
+          -7.1,
+          -9.7,
+          -12.0
+        ],
+        "lowpassHarmonic": 0.0,
+        "microAmDepth": 0.0,
+        "microFmCents": 0.0,
+        "partials": 8,
+        "subHalf": 0.0,
+        "subThird": 0.0,
+        "tiltDbPerOctave": -3.0
+      },
+      "variation": {
+        "durationPercent": 25,
+        "pitchSemitones": 0.2,
+        "formantPercent": 0,
+        "mutationWeight": 0.3,
+        "harmonicTiltDb": 2.5,
+        "glidePercent": 50,
+        "pulseRatePercent": 10,
+        "pulseDepth": 0.2,
+        "attackPercent": 50,
+        "releasePercent": 50
+      }
+    },
+    {
+      "contour": {
+        "baseHz": 14.8,
+        "durationS": 18.0,
+        "jitter": 0.001,
+        "jumpHoldS": 0.15,
+        "jumpRatePerS": 0.0,
+        "jumpSemitones": 12.0,
+        "points": [
+          [
+            0.0,
+            0.0,
+            "exponential"
+          ],
+          [
+            0.15,
+            0.11,
+            "exponential"
+          ],
+          [
+            1.0,
+            -0.78,
+            "exponential"
+          ]
+        ],
+        "vibratoDepthSemitones": 0.0,
+        "vibratoFadeS": 0.3,
+        "vibratoRateHz": 4.0
+      },
+      "envelope": {
+        "attackS": 1.5,
+        "pitchCouplingDb": 0.0,
+        "releaseS": 3.0
+      },
+      "formants": {
+        "amount": 0.77,
+        "endHz": [
+          45.0
+        ],
+        "gain": [
+          1.0
+        ],
+        "quality": 2.0,
+        "shift": 1.0,
+        "startHz": [
+          51.0
+        ]
+      },
+      "id": "call_b",
+      "noise": {
+        "bandHz": 1000.0,
+        "bandLimited": true,
+        "bandQuality": 1.5,
+        "bandRatio": 2.0,
+        "color": "pink",
+        "followsPitch": true,
+        "level": 0.07
+      },
+      "pulse": {
+        "depth": 1.0,
+        "rateEndHz": -1.0,
+        "rateHz": 0.0,
+        "shape": 0.0
+      },
+      "spectrum": {
+        "detuneCents": 1.0,
+        "drift": 0.1,
+        "harmonicLevelsDb": [
+          0.0,
+          -4.2,
+          -13.4,
+          -18.4,
+          -22.3,
+          -25.4,
+          -28.1,
+          -30.4
+        ],
+        "lowpassHarmonic": 0.0,
+        "microAmDepth": 0.0,
+        "microFmCents": 0.6,
+        "partials": 8,
+        "subHalf": 0.0,
+        "subThird": 0.0,
+        "tiltDbPerOctave": -2.0
+      },
+      "variation": {
+        "durationPercent": 40,
+        "pitchSemitones": 0.1,
+        "formantPercent": 0,
+        "mutationWeight": 0.3,
+        "harmonicTiltDb": 3,
+        "noisePercent": 25,
+        "glidePercent": 50,
+        "turningPoint": 0.2,
+        "attackPercent": 70,
+        "releasePercent": 70
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a_b",
+      "units": [
+        "call_a",
+        "call_b"
+      ],
+      "gapsS": [
+        3,
+        8
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "id": "series",
+      "phrase": "a_b",
+      "repeat": [
+        1,
+        1
+      ]
+    }
+  ],
+  "song": {
+    "order": [
+      "series"
+    ],
+    "stayProbability": 1.0,
+    "pauseS": [
+      25,
+      60
+    ]
+  },
+  "environment": {
+    "reverbS": 8,
+    "noiseBed": 0.004,
+    "noiseColor": "brown",
+    "distance": 0.6
+  }
+}

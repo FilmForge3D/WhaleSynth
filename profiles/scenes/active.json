@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "active",
+  "name": "Aktiv",
+  "seed": 12,
+  "levelDb": 0,
+  "groups": [
+    {"profile": "humpback", "count": 2, "distance": 0.2},
+    {"profile": "orca", "count": 2, "distance": 0.5},
+    {"profile": "beluga", "count": 2, "distance": 0.3},
+    {"profile": "blue", "count": 1, "distance": 0.8},
+    {"profile": "dolphin", "count": 1, "distance": 0.12}
+  ],
+  "controls": {"whales": 0.5, "ocean": 0.5, "bubbles": 0.5, "wind": 0.4, "activity": 0.75},
+  "microphones": {
+    "fadeS": 0.6,
+    "water": {"on": true, "ambienceDb": 0},
+    "air": {"on": true, "ambienceDb": 0}
+  }
+}

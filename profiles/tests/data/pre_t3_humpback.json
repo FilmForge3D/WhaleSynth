@@ -1,0 +1,1397 @@
+{
+  "schemaVersion": 1,
+  "id": "humpback",
+  "name": "Buckelwal",
+  "category": "baleen",
+  "species": {
+    "pitchRangeHz": [
+      50,
+      2500
+    ],
+    "audibleOctaves": 0
+  },
+  "units": [
+    {
+      "contour": {
+        "baseHz": 134.2,
+        "durationS": 1.2,
+        "jitter": 0.003,
+        "jumpHoldS": 0.15,
+        "jumpRatePerS": 0.0,
+        "jumpSemitones": 12.0,
+        "points": [
+          [
+            0.0,
+            0.0,
+            "bezier"
+          ],
+          [
+            0.65,
+            11.9,
+            "exponential"
+          ],
+          [
+            1.0,
+            9.8,
+            "exponential"
+          ]
+        ],
+        "vibratoDepthSemitones": 0.0,
+        "vibratoFadeS": 0.3,
+        "vibratoRateHz": 4.0
+      },
+      "envelope": {
+        "attackS": 0.06,
+        "pitchCouplingDb": 2.0,
+        "releaseS": 0.35
+      },
+      "formants": {
+        "amount": 0.85,
+        "endHz": [
+          900.0,
+          2300.0
+        ],
+        "gain": [
+          1.0,
+          1.0
+        ],
+        "quality": 4.0,
+        "shift": 1.0,
+        "startHz": [
+          500.0,
+          1500.0
+        ]
+      },
+      "id": "whoop_up",
+      "noise": {
+        "bandHz": 1000.0,
+        "bandLimited": true,
+        "bandQuality": 1.5,
+        "bandRatio": 2.0,
+        "color": "pink",
+        "followsPitch": true,
+        "level": 0.1
+      },
+      "pulse": {
+        "depth": 1.0,
+        "rateEndHz": -1.0,
+        "rateHz": 0.0,
+        "shape": 0.0
+      },
+      "spectrum": {
+        "detuneCents": 4.0,
+        "drift": 0.15,
+        "harmonicLevelsDb": [
+          0.0,
+          -6.9,
+          -33.0,
+          -38.0,
+          -41.9,
+          -45.0,
+          -47.7,
+          -50.0
+        ],
+        "lowpassHarmonic": 0.0,
+        "microAmDepth": 0.05,
+        "microFmCents": 19.6,
+        "partials": 20,
+        "subHalf": 0.0,
+        "subThird": 0.0,
+        "tiltDbPerOctave": -6.0
+      },
+      "variation": {
+        "durationPercent": 25,
+        "pitchSemitones": 2.0,
+        "formantPercent": 8,
+        "mutationWeight": 0.5,
+        "harmonicTiltDb": 8,
+        "noisePercent": 30,
+        "glidePercent": 65,
+        "turningPoint": 0.2,
+        "attackPercent": 60,
+        "releasePercent": 60
+      }
+    },
+    {
+      "contour": {
+        "baseHz": 201.0,
+        "durationS": 0.9,
+        "jitter": 0.003,
+        "jumpHoldS": 0.15,
+        "jumpRatePerS": 0.0,
+        "jumpSemitones": 12.0,
+        "points": [
+          [
+            0,
+            0,
+            "bezier"
+          ],
+          [
+            0.6,
+            9.0,
+            "exponential"
+          ],
+          [
+            1,
+            7.5,
+            "exponential"
+          ]
+        ],
+        "vibratoDepthSemitones": 0.0,
+        "vibratoFadeS": 0.3,
+        "vibratoRateHz": 4.0
+      },
+      "envelope": {
+        "attackS": 0.06,
+        "pitchCouplingDb": 2.0,
+        "releaseS": 0.35
+      },
+      "formants": {
+        "amount": 0.85,
+        "endHz": [
+          900.0,
+          2300.0
+        ],
+        "gain": [
+          1.0,
+          1.0
+        ],
+        "quality": 4.0,
+        "shift": 1.0,
+        "startHz": [
+          500.0,
+          1500.0
+        ]
+      },
+      "id": "whoop_high",
+      "noise": {
+        "bandHz": 1000.0,
+        "bandLimited": true,
+        "bandQuality": 1.5,
+        "bandRatio": 2.0,
+        "color": "pink",
+        "followsPitch": true,
+        "level": 0.1
+      },
+      "pulse": {
+        "depth": 1.0,
+        "rateEndHz": -1.0,
+        "rateHz": 0.0,
+        "shape": 0.0
+      },
+      "spectrum": {
+        "detuneCents": 4.0,
+        "drift": 0.15,
+        "harmonicLevelsDb": [
+          0.0,
+          -6.9,
+          -33.0,
+          -38.0,
+          -41.9,
+          -45.0,
+          -47.7,
+          -50.0
+        ],
+        "lowpassHarmonic": 0.0,
+        "microAmDepth": 0.05,
+        "microFmCents": 19.6,
+        "partials": 20,
+        "subHalf": 0.0,
+        "subThird": 0.0,
+        "tiltDbPerOctave": -6.0
+      },
+      "variation": {
+        "durationPercent": 25,
+        "pitchSemitones": 2.0,
+        "formantPercent": 8,
+        "mutationWeight": 0.5,
+        "harmonicTiltDb": 8,
+        "noisePercent": 30,
+        "glidePercent": 65,
+        "turningPoint": 0.2,
+        "attackPercent": 60,
+        "releasePercent": 60
+      }
+    },
+    {
+      "contour": {
+        "baseHz": 134.2,
+        "durationS": 0.6,
+        "jitter": 0.003,
+        "jumpHoldS": 0.15,
+        "jumpRatePerS": 0.0,
+        "jumpSemitones": 12.0,
+        "points": [
+          [
+            0.0,
+            0.0,
+            "bezier"
+          ],
+          [
+            0.65,
+            11.9,
+            "exponential"
+          ],
+          [
+            1.0,
+            9.8,
+            "exponential"
+          ]
+        ],
+        "vibratoDepthSemitones": 0.0,
+        "vibratoFadeS": 0.3,
+        "vibratoRateHz": 4.0
+      },
+      "envelope": {
+        "attackS": 0.06,
+        "pitchCouplingDb": 2.0,
+        "releaseS": 0.35
+      },
+      "formants": {
+        "amount": 0.85,
+        "endHz": [
+          900.0,
+          2300.0
+        ],
+        "gain": [
+          1.0,
+          1.0
+        ],
+        "quality": 4.0,
+        "shift": 1.0,
+        "startHz": [
+          500.0,
+          1500.0
+        ]
+      },
+      "id": "whoop_short",
+      "noise": {
+        "bandHz": 1000.0,
+        "bandLimited": true,
+        "bandQuality": 1.5,
+        "bandRatio": 2.0,
+        "color": "pink",
+        "followsPitch": true,
+        "level": 0.1
+      },
+      "pulse": {
+        "depth": 1.0,
+        "rateEndHz": -1.0,
+        "rateHz": 0.0,
+        "shape": 0.0
+      },
+      "spectrum": {
+        "detuneCents": 4.0,
+        "drift": 0.15,
+        "harmonicLevelsDb": [
+          0.0,
+          -6.9,
+          -33.0,
+          -38.0,
+          -41.9,
+          -45.0,
+          -47.7,
+          -50.0
+        ],
+        "lowpassHarmonic": 0.0,
+        "microAmDepth": 0.05,
+        "microFmCents": 19.6,
+        "partials": 20,
+        "subHalf": 0.0,
+        "subThird": 0.0,
+        "tiltDbPerOctave": -6.0
+      },
+      "variation": {
+        "durationPercent": 25,
+        "pitchSemitones": 2.0,
+        "formantPercent": 8,
+        "mutationWeight": 0.5,
+        "harmonicTiltDb": 8,
+        "noisePercent": 30,
+        "glidePercent": 65,
+        "turningPoint": 0.2,
+        "attackPercent": 60,
+        "releasePercent": 60
+      }
+    },
+    {
+      "contour": {
+        "baseHz": 340.0,
+        "durationS": 1.0,
+        "jitter": 0.003,
+        "jumpHoldS": 0.15,
+        "jumpRatePerS": 0.0,
+        "jumpSemitones": 12.0,
+        "points": [
+          [
+            0,
+            0,
+            "bezier"
+          ],
+          [
+            0.4,
+            -9.0,
+            "exponential"
+          ],
+          [
+            1,
+            -7.0,
+            "exponential"
+          ]
+        ],
+        "vibratoDepthSemitones": 0.0,
+        "vibratoFadeS": 0.3,
+        "vibratoRateHz": 4.0
+      },
+      "envelope": {
+        "attackS": 0.06,
+        "pitchCouplingDb": 2.0,
+        "releaseS": 0.35
+      },
+      "formants": {
+        "amount": 0.85,
+        "endHz": [
+          900.0,
+          2300.0
+        ],
+        "gain": [
+          1.0,
+          1.0
+        ],
+        "quality": 4.0,
+        "shift": 1.0,
+        "startHz": [
+          500.0,
+          1500.0
+        ]
+      },
+      "id": "whoop_down",
+      "noise": {
+        "bandHz": 1000.0,
+        "bandLimited": true,
+        "bandQuality": 1.5,
+        "bandRatio": 2.0,
+        "color": "pink",
+        "followsPitch": true,
+        "level": 0.1
+      },
+      "pulse": {
+        "depth": 1.0,
+        "rateEndHz": -1.0,
+        "rateHz": 0.0,
+        "shape": 0.0
+      },
+      "spectrum": {
+        "detuneCents": 4.0,
+        "drift": 0.15,
+        "harmonicLevelsDb": [
+          0.0,
+          -6.9,
+          -33.0,
+          -38.0,
+          -41.9,
+          -45.0,
+          -47.7,
+          -50.0
+        ],
+        "lowpassHarmonic": 0.0,
+        "microAmDepth": 0.05,
+        "microFmCents": 19.6,
+        "partials": 20,
+        "subHalf": 0.0,
+        "subThird": 0.0,
+        "tiltDbPerOctave": -6.0
+      },
+      "variation": {
+        "durationPercent": 25,
+        "pitchSemitones": 2.0,
+        "formantPercent": 8,
+        "mutationWeight": 0.5,
+        "harmonicTiltDb": 8,
+        "noisePercent": 30,
+        "glidePercent": 65,
+        "turningPoint": 0.2,
+        "attackPercent": 60,
+        "releasePercent": 60
+      }
+    },
+    {
+      "contour": {
+        "baseHz": 489.8,
+        "durationS": 3.0,
+        "jitter": 0.003,
+        "jumpHoldS": 0.15,
+        "jumpRatePerS": 0.0,
+        "jumpSemitones": 12.0,
+        "points": [
+          [
+            0.0,
+            0.0,
+            "bezier"
+          ],
+          [
+            0.2,
+            0.5,
+            "exponential"
+          ],
+          [
+            1.0,
+            -5.91,
+            "exponential"
+          ]
+        ],
+        "vibratoDepthSemitones": 0.1,
+        "vibratoFadeS": 0.8,
+        "vibratoRateHz": 3.0
+      },
+      "envelope": {
+        "attackS": 0.25,
+        "pitchCouplingDb": 1.5,
+        "releaseS": 1.0
+      },
+      "formants": {
+        "amount": 0.96,
+        "endHz": [
+          400.0,
+          1600.0,
+          2200.0
+        ],
+        "gain": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "quality": 4.0,
+        "shift": 1.0,
+        "startHz": [
+          700.0,
+          1200.0,
+          2600.0
+        ]
+      },
+      "id": "moan_down",
+      "noise": {
+        "bandHz": 1000.0,
+        "bandLimited": true,
+        "bandQuality": 1.5,
+        "bandRatio": 2.0,
+        "color": "pink",
+        "followsPitch": true,
+        "level": 0.1
+      },
+      "pulse": {
+        "depth": 1.0,
+        "rateEndHz": -1.0,
+        "rateHz": 0.0,
+        "shape": 0.0
+      },
+      "spectrum": {
+        "detuneCents": 3.0,
+        "drift": 0.2,
+        "harmonicLevelsDb": [
+          0.0,
+          -7.6,
+          -24.0,
+          -29.0,
+          -32.9,
+          -36.0,
+          -38.7,
+          -41.0
+        ],
+        "lowpassHarmonic": 0.0,
+        "microAmDepth": 0.05,
+        "microFmCents": 3.8,
+        "partials": 24,
+        "subHalf": 0.0,
+        "subThird": 0.0,
+        "tiltDbPerOctave": -7.0
+      },
+      "variation": {
+        "durationPercent": 13,
+        "pitchSemitones": 2.0,
+        "formantPercent": 8,
+        "mutationWeight": 1.0,
+        "harmonicTiltDb": 4.5,
+        "noisePercent": 30,
+        "glidePercent": 6,
+        "attackPercent": 60,
+        "releasePercent": 25
+      }
+    },
+    {
+      "contour": {
+        "baseHz": 489.8,
+        "durationS": 5.0,
+        "jitter": 0.003,
+        "jumpHoldS": 0.15,
+        "jumpRatePerS": 0.0,
+        "jumpSemitones": 12.0,
+        "points": [
+          [
+            0,
+            0,
+            "bezier"
+          ],
+          [
+            0.15,
+            0.5,
+            "exponential"
+          ],
+          [
+            1,
+            -9.0,
+            "exponential"
+          ]
+        ],
+        "vibratoDepthSemitones": 0.1,
+        "vibratoFadeS": 0.8,
+        "vibratoRateHz": 3.0
+      },
+      "envelope": {
+        "attackS": 0.25,
+        "pitchCouplingDb": 1.5,
+        "releaseS": 1.0
+      },
+      "formants": {
+        "amount": 0.96,
+        "endHz": [
+          400.0,
+          1600.0,
+          2200.0
+        ],
+        "gain": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "quality": 4.0,
+        "shift": 1.0,
+        "startHz": [
+          700.0,
+          1200.0,
+          2600.0
+        ]
+      },
+      "id": "moan_long",
+      "noise": {
+        "bandHz": 1000.0,
+        "bandLimited": true,
+        "bandQuality": 1.5,
+        "bandRatio": 2.0,
+        "color": "pink",
+        "followsPitch": true,
+        "level": 0.1
+      },
+      "pulse": {
+        "depth": 1.0,
+        "rateEndHz": -1.0,
+        "rateHz": 0.0,
+        "shape": 0.0
+      },
+      "spectrum": {
+        "detuneCents": 3.0,
+        "drift": 0.2,
+        "harmonicLevelsDb": [
+          0.0,
+          -7.6,
+          -24.0,
+          -29.0,
+          -32.9,
+          -36.0,
+          -38.7,
+          -41.0
+        ],
+        "lowpassHarmonic": 0.0,
+        "microAmDepth": 0.05,
+        "microFmCents": 3.8,
+        "partials": 24,
+        "subHalf": 0.0,
+        "subThird": 0.0,
+        "tiltDbPerOctave": -7.0
+      },
+      "variation": {
+        "durationPercent": 13,
+        "pitchSemitones": 2.0,
+        "formantPercent": 8,
+        "mutationWeight": 1.0,
+        "harmonicTiltDb": 4.5,
+        "noisePercent": 30,
+        "glidePercent": 3,
+        "attackPercent": 60,
+        "releasePercent": 25
+      }
+    },
+    {
+      "contour": {
+        "baseHz": 380.0,
+        "durationS": 2.5,
+        "jitter": 0.003,
+        "jumpHoldS": 0.15,
+        "jumpRatePerS": 0.0,
+        "jumpSemitones": 12.0,
+        "points": [
+          [
+            0,
+            0,
+            "bezier"
+          ],
+          [
+            0.7,
+            5.0,
+            "exponential"
+          ],
+          [
+            1,
+            4.0,
+            "exponential"
+          ]
+        ],
+        "vibratoDepthSemitones": 0.1,
+        "vibratoFadeS": 0.8,
+        "vibratoRateHz": 3.0
+      },
+      "envelope": {
+        "attackS": 0.25,
+        "pitchCouplingDb": 1.5,
+        "releaseS": 1.0
+      },
+      "formants": {
+        "amount": 0.96,
+        "endHz": [
+          400.0,
+          1600.0,
+          2200.0
+        ],
+        "gain": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "quality": 4.0,
+        "shift": 1.0,
+        "startHz": [
+          700.0,
+          1200.0,
+          2600.0
+        ]
+      },
+      "id": "moan_up",
+      "noise": {
+        "bandHz": 1000.0,
+        "bandLimited": true,
+        "bandQuality": 1.5,
+        "bandRatio": 2.0,
+        "color": "pink",
+        "followsPitch": true,
+        "level": 0.1
+      },
+      "pulse": {
+        "depth": 1.0,
+        "rateEndHz": -1.0,
+        "rateHz": 0.0,
+        "shape": 0.0
+      },
+      "spectrum": {
+        "detuneCents": 3.0,
+        "drift": 0.2,
+        "harmonicLevelsDb": [
+          0.0,
+          -7.6,
+          -24.0,
+          -29.0,
+          -32.9,
+          -36.0,
+          -38.7,
+          -41.0
+        ],
+        "lowpassHarmonic": 0.0,
+        "microAmDepth": 0.05,
+        "microFmCents": 3.8,
+        "partials": 24,
+        "subHalf": 0.0,
+        "subThird": 0.0,
+        "tiltDbPerOctave": -7.0
+      },
+      "variation": {
+        "durationPercent": 13,
+        "pitchSemitones": 2.0,
+        "formantPercent": 8,
+        "mutationWeight": 1.0,
+        "harmonicTiltDb": 4.5,
+        "noisePercent": 30,
+        "glidePercent": 6,
+        "attackPercent": 60,
+        "releasePercent": 25
+      }
+    },
+    {
+      "contour": {
+        "baseHz": 44.0,
+        "durationS": 0.7,
+        "jitter": 0.003,
+        "jumpHoldS": 0.15,
+        "jumpRatePerS": 0.0,
+        "jumpSemitones": 12.0,
+        "points": [
+          [
+            0.0,
+            1.0,
+            "exponential"
+          ],
+          [
+            1.0,
+            -2.0,
+            "exponential"
+          ]
+        ],
+        "vibratoDepthSemitones": 0.0,
+        "vibratoFadeS": 0.3,
+        "vibratoRateHz": 4.0
+      },
+      "envelope": {
+        "attackS": 0.03,
+        "pitchCouplingDb": 0.0,
+        "releaseS": 0.25
+      },
+      "formants": {
+        "amount": 0.69,
+        "endHz": [
+          300.0,
+          800.0
+        ],
+        "gain": [
+          1.0,
+          1.0
+        ],
+        "quality": 4.0,
+        "shift": 1.0,
+        "startHz": [
+          350.0,
+          900.0
+        ]
+      },
+      "id": "grunt",
+      "noise": {
+        "bandHz": 1000.0,
+        "bandLimited": true,
+        "bandQuality": 1.0,
+        "bandRatio": 3.0,
+        "color": "brown",
+        "followsPitch": true,
+        "level": 0.22
+      },
+      "pulse": {
+        "depth": 0.84,
+        "rateEndHz": -1.0,
+        "rateHz": 20.5,
+        "shape": 0.6
+      },
+      "spectrum": {
+        "detuneCents": 6.0,
+        "drift": 0.2,
+        "harmonicLevelsDb": [],
+        "lowpassHarmonic": 4.0,
+        "microAmDepth": 0.0,
+        "microFmCents": 0.0,
+        "partials": 16,
+        "subHalf": 0.4,
+        "subThird": 0.0,
+        "tiltDbPerOctave": -12.0
+      },
+      "variation": {
+        "durationPercent": 30,
+        "pitchSemitones": 2.0,
+        "formantPercent": 8,
+        "mutationWeight": 1.0,
+        "harmonicTiltDb": 12,
+        "noisePercent": 30,
+        "glidePercent": 50,
+        "pulseRatePercent": 90,
+        "pulseDepth": 0.9,
+        "attackPercent": 60,
+        "releasePercent": 90
+      }
+    },
+    {
+      "contour": {
+        "baseHz": 34.9,
+        "durationS": 0.7,
+        "jitter": 0.003,
+        "jumpHoldS": 0.15,
+        "jumpRatePerS": 0.0,
+        "jumpSemitones": 12.0,
+        "points": [
+          [
+            0.0,
+            1.0,
+            "exponential"
+          ],
+          [
+            1.0,
+            -2.0,
+            "exponential"
+          ]
+        ],
+        "vibratoDepthSemitones": 0.0,
+        "vibratoFadeS": 0.3,
+        "vibratoRateHz": 4.0
+      },
+      "envelope": {
+        "attackS": 0.03,
+        "pitchCouplingDb": 0.0,
+        "releaseS": 0.25
+      },
+      "formants": {
+        "amount": 0.69,
+        "endHz": [
+          300.0,
+          800.0
+        ],
+        "gain": [
+          1.0,
+          1.0
+        ],
+        "quality": 4.0,
+        "shift": 1.0,
+        "startHz": [
+          350.0,
+          900.0
+        ]
+      },
+      "id": "grunt_low",
+      "noise": {
+        "bandHz": 1000.0,
+        "bandLimited": true,
+        "bandQuality": 1.0,
+        "bandRatio": 3.0,
+        "color": "brown",
+        "followsPitch": true,
+        "level": 0.22
+      },
+      "pulse": {
+        "depth": 0.84,
+        "rateEndHz": -1.0,
+        "rateHz": 20.5,
+        "shape": 0.6
+      },
+      "spectrum": {
+        "detuneCents": 6.0,
+        "drift": 0.2,
+        "harmonicLevelsDb": [],
+        "lowpassHarmonic": 4.0,
+        "microAmDepth": 0.0,
+        "microFmCents": 0.0,
+        "partials": 16,
+        "subHalf": 0.4,
+        "subThird": 0.0,
+        "tiltDbPerOctave": -12.0
+      },
+      "variation": {
+        "durationPercent": 30,
+        "pitchSemitones": 2.0,
+        "formantPercent": 8,
+        "mutationWeight": 1.0,
+        "harmonicTiltDb": 12,
+        "noisePercent": 30,
+        "glidePercent": 50,
+        "pulseRatePercent": 90,
+        "pulseDepth": 0.9,
+        "attackPercent": 60,
+        "releasePercent": 90
+      }
+    },
+    {
+      "contour": {
+        "baseHz": 156.2,
+        "durationS": 1.5,
+        "jitter": 0.003,
+        "jumpHoldS": 0.15,
+        "jumpRatePerS": 0.0,
+        "jumpSemitones": 12.0,
+        "points": [
+          [
+            0.0,
+            0.0,
+            "exponential"
+          ],
+          [
+            1.0,
+            3.0,
+            "exponential"
+          ]
+        ],
+        "vibratoDepthSemitones": 0.0,
+        "vibratoFadeS": 0.3,
+        "vibratoRateHz": 4.0
+      },
+      "envelope": {
+        "attackS": 0.04,
+        "pitchCouplingDb": 0.0,
+        "releaseS": 0.3
+      },
+      "formants": {
+        "amount": 0.6,
+        "endHz": [
+          1100.0,
+          2500.0
+        ],
+        "gain": [
+          1.0,
+          1.0
+        ],
+        "quality": 4.0,
+        "shift": 1.0,
+        "startHz": [
+          800.0,
+          2000.0
+        ]
+      },
+      "id": "creak",
+      "noise": {
+        "bandHz": 1000.0,
+        "bandLimited": true,
+        "bandQuality": 1.0,
+        "bandRatio": 4.0,
+        "color": "pink",
+        "followsPitch": true,
+        "level": 0.1
+      },
+      "pulse": {
+        "depth": 0.92,
+        "rateEndHz": 59.1,
+        "rateHz": 39.4,
+        "shape": 0.34
+      },
+      "spectrum": {
+        "detuneCents": 8.0,
+        "drift": 0.25,
+        "harmonicLevelsDb": [
+          0.0,
+          -17.2,
+          -21.0,
+          -25.9,
+          -29.8,
+          -33.0,
+          -35.6,
+          -37.9
+        ],
+        "lowpassHarmonic": 0.0,
+        "microAmDepth": 0.0,
+        "microFmCents": 0.0,
+        "partials": 24,
+        "subHalf": 0.3,
+        "subThird": 0.2,
+        "tiltDbPerOctave": -3.0
+      },
+      "variation": {
+        "durationPercent": 22,
+        "pitchSemitones": 2.0,
+        "formantPercent": 8,
+        "mutationWeight": 1.0,
+        "harmonicTiltDb": 12,
+        "noisePercent": 12,
+        "glidePercent": 50,
+        "pulseRatePercent": 90,
+        "pulseDepth": 0.5,
+        "attackPercent": 60,
+        "releasePercent": 90
+      }
+    },
+    {
+      "contour": {
+        "baseHz": 156.2,
+        "durationS": 2.4,
+        "jitter": 0.003,
+        "jumpHoldS": 0.15,
+        "jumpRatePerS": 0.0,
+        "jumpSemitones": 12.0,
+        "points": [
+          [
+            0.0,
+            0.0,
+            "exponential"
+          ],
+          [
+            1.0,
+            3.0,
+            "exponential"
+          ]
+        ],
+        "vibratoDepthSemitones": 0.0,
+        "vibratoFadeS": 0.3,
+        "vibratoRateHz": 4.0
+      },
+      "envelope": {
+        "attackS": 0.04,
+        "pitchCouplingDb": 0.0,
+        "releaseS": 0.3
+      },
+      "formants": {
+        "amount": 0.6,
+        "endHz": [
+          1100.0,
+          2500.0
+        ],
+        "gain": [
+          1.0,
+          1.0
+        ],
+        "quality": 4.0,
+        "shift": 1.0,
+        "startHz": [
+          800.0,
+          2000.0
+        ]
+      },
+      "id": "creak_slow",
+      "noise": {
+        "bandHz": 1000.0,
+        "bandLimited": true,
+        "bandQuality": 1.0,
+        "bandRatio": 4.0,
+        "color": "pink",
+        "followsPitch": true,
+        "level": 0.1
+      },
+      "pulse": {
+        "depth": 0.92,
+        "rateEndHz": 35.5,
+        "rateHz": 23.6,
+        "shape": 0.34
+      },
+      "spectrum": {
+        "detuneCents": 8.0,
+        "drift": 0.25,
+        "harmonicLevelsDb": [
+          0.0,
+          -17.2,
+          -21.0,
+          -25.9,
+          -29.8,
+          -33.0,
+          -35.6,
+          -37.9
+        ],
+        "lowpassHarmonic": 0.0,
+        "microAmDepth": 0.0,
+        "microFmCents": 0.0,
+        "partials": 24,
+        "subHalf": 0.3,
+        "subThird": 0.2,
+        "tiltDbPerOctave": -3.0
+      },
+      "variation": {
+        "durationPercent": 22,
+        "pitchSemitones": 2.0,
+        "formantPercent": 8,
+        "mutationWeight": 1.0,
+        "harmonicTiltDb": 12,
+        "noisePercent": 12,
+        "glidePercent": 50,
+        "pulseRatePercent": 90,
+        "pulseDepth": 0.5,
+        "attackPercent": 60,
+        "releasePercent": 90
+      }
+    },
+    {
+      "contour": {
+        "baseHz": 736.2,
+        "durationS": 0.6,
+        "jitter": 0.006,
+        "jumpHoldS": 0.15,
+        "jumpRatePerS": 0.0,
+        "jumpSemitones": 12.0,
+        "points": [
+          [
+            0.0,
+            0.0,
+            "bezier"
+          ],
+          [
+            0.5,
+            0.02,
+            "bezier"
+          ],
+          [
+            1.0,
+            0.0,
+            "exponential"
+          ]
+        ],
+        "vibratoDepthSemitones": 0.4,
+        "vibratoFadeS": 0.15,
+        "vibratoRateHz": 6.0
+      },
+      "envelope": {
+        "attackS": 0.03,
+        "pitchCouplingDb": 2.0,
+        "releaseS": 0.2
+      },
+      "formants": {
+        "amount": 0.7,
+        "endHz": [],
+        "gain": [],
+        "quality": 4.0,
+        "shift": 1.0,
+        "startHz": []
+      },
+      "id": "squeak",
+      "noise": {
+        "bandHz": 1000.0,
+        "bandLimited": true,
+        "bandQuality": 1.5,
+        "bandRatio": 2.0,
+        "color": "pink",
+        "followsPitch": true,
+        "level": 0.0
+      },
+      "pulse": {
+        "depth": 1.0,
+        "rateEndHz": -1.0,
+        "rateHz": 0.0,
+        "shape": 0.0
+      },
+      "spectrum": {
+        "detuneCents": 2.0,
+        "drift": 0.1,
+        "harmonicLevelsDb": [
+          0.0,
+          -20.7,
+          -31.8,
+          -36.7,
+          -40.6,
+          -43.8,
+          -46.4,
+          -48.7
+        ],
+        "lowpassHarmonic": 0.0,
+        "microAmDepth": 0.0,
+        "microFmCents": 13.0,
+        "partials": 6,
+        "subHalf": 0.0,
+        "subThird": 0.0,
+        "tiltDbPerOctave": -12.0
+      },
+      "variation": {
+        "durationPercent": 35,
+        "pitchSemitones": 0.4,
+        "formantPercent": 8,
+        "mutationWeight": 1.0,
+        "harmonicTiltDb": 3.3,
+        "attackPercent": 80,
+        "releasePercent": 90
+      }
+    },
+    {
+      "contour": {
+        "baseHz": 736.2,
+        "durationS": 0.6,
+        "jitter": 0.006,
+        "jumpHoldS": 0.15,
+        "jumpRatePerS": 0.0,
+        "jumpSemitones": 12.0,
+        "points": [
+          [
+            0,
+            0,
+            "bezier"
+          ],
+          [
+            1,
+            4.0,
+            "exponential"
+          ]
+        ],
+        "vibratoDepthSemitones": 0.4,
+        "vibratoFadeS": 0.15,
+        "vibratoRateHz": 6.0
+      },
+      "envelope": {
+        "attackS": 0.03,
+        "pitchCouplingDb": 2.0,
+        "releaseS": 0.2
+      },
+      "formants": {
+        "amount": 0.7,
+        "endHz": [],
+        "gain": [],
+        "quality": 4.0,
+        "shift": 1.0,
+        "startHz": []
+      },
+      "id": "squeak_rise",
+      "noise": {
+        "bandHz": 1000.0,
+        "bandLimited": true,
+        "bandQuality": 1.5,
+        "bandRatio": 2.0,
+        "color": "pink",
+        "followsPitch": true,
+        "level": 0.0
+      },
+      "pulse": {
+        "depth": 1.0,
+        "rateEndHz": -1.0,
+        "rateHz": 0.0,
+        "shape": 0.0
+      },
+      "spectrum": {
+        "detuneCents": 2.0,
+        "drift": 0.1,
+        "harmonicLevelsDb": [
+          0.0,
+          -20.7,
+          -31.8,
+          -36.7,
+          -40.6,
+          -43.8,
+          -46.4,
+          -48.7
+        ],
+        "lowpassHarmonic": 0.0,
+        "microAmDepth": 0.0,
+        "microFmCents": 13.0,
+        "partials": 6,
+        "subHalf": 0.0,
+        "subThird": 0.0,
+        "tiltDbPerOctave": -12.0
+      },
+      "variation": {
+        "durationPercent": 35,
+        "pitchSemitones": 0.4,
+        "formantPercent": 8,
+        "mutationWeight": 1.0,
+        "harmonicTiltDb": 3.3,
+        "attackPercent": 80,
+        "releasePercent": 90
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "rise_fall",
+      "units": [
+        "whoop_up",
+        "moan_down",
+        "grunt"
+      ],
+      "gapsS": [
+        0.4,
+        0.9
+      ]
+    },
+    {
+      "id": "high_calls",
+      "units": [
+        "whoop_high",
+        "whoop_short",
+        "squeak",
+        "squeak_rise"
+      ],
+      "gapsS": [
+        0.2,
+        0.5
+      ]
+    },
+    {
+      "id": "low_moans",
+      "units": [
+        "moan_long",
+        "grunt_low",
+        "moan_up"
+      ],
+      "gapsS": [
+        0.8,
+        1.6
+      ]
+    },
+    {
+      "id": "creaks",
+      "units": [
+        "creak",
+        "creak_slow",
+        "creak",
+        "grunt"
+      ],
+      "gapsS": [
+        0.3,
+        0.7
+      ]
+    },
+    {
+      "id": "swoops",
+      "units": [
+        "whoop_down",
+        "whoop_up",
+        "moan_down"
+      ],
+      "gapsS": [
+        0.5,
+        1.0
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "id": "A",
+      "phrase": "rise_fall",
+      "repeat": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "B",
+      "phrase": "high_calls",
+      "repeat": [
+        2,
+        5
+      ]
+    },
+    {
+      "id": "C",
+      "phrase": "low_moans",
+      "repeat": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "D",
+      "phrase": "creaks",
+      "repeat": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "E",
+      "phrase": "swoops",
+      "repeat": [
+        2,
+        4
+      ]
+    }
+  ],
+  "song": {
+    "order": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "stayProbability": 0.85,
+    "pauseS": [
+      1,
+      4
+    ]
+  },
+  "environment": {
+    "reverbS": 6,
+    "noiseBed": 0.003,
+    "noiseColor": "brown",
+    "distance": 0.4
+  }
+}

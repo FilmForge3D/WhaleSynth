@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "id": "fin",
+  "name": "Finnwal",
+  "category": "baleen",
+  "groupDistance": 0.17,
+  "displayDepthM": 170,
+  "species": {
+    "pitchRangeHz": [14, 140],
+    "audibleOctaves": 3,
+    "defaults": {
+      "spectrum": {"partials": 12, "subHalf": 0.0, "microFmCents": 3.0},
+      "envelope": {"attackS": 0.1, "releaseS": 0.3},
+      "noise": {"level": 0.0},
+      "pulse": {"depth": 0.0},
+      "formants": {"amount": 0.0}
+    }
+  },
+  "units": [
+    {
+      "id": "pulse_20",
+      "contour": {"baseHz": 20.5, "durationS": 1.1, "jitter": 0.002, "points": [[0, 8.24, "exponential"], [0.6, 0.68, "exponential"], [1, 0.0, "linear"]]},
+      "envelope": {"attackS": 0.35, "releaseS": 0.9},
+      "spectrum": {"partials": 24, "harmonicLevelsDb": [0, -50, -24], "microFmCents": 2.0},
+      "excitation": {"amount": 1, "weightsFit": [0.2, 0.2, 0.6], "blend": [0, 0.6], "weightSpread": 0.1, "mixing": "commonPhase"},
+      "noise": {"level": 0.024, "color": "pink", "bandLimited": true, "bandQuality": 1.0, "bandRatio": 1.5, "bandOrder": 3, "followsPitch": true},
+      "variation": {"durationPercent": 12, "pitchSemitones": 0.5, "glidePercent": 15, "attackPercent": 40, "releasePercent": 40, "harmonicTiltDb": 2}
+    },
+    {
+      "id": "pulse_backbeat",
+      "contour": {"baseHz": 16.5, "durationS": 1.2, "jitter": 0.002, "points": [[0, 5.75, "exponential"], [0.6, 0.68, "exponential"], [1, 0.0, "linear"]]},
+      "envelope": {"attackS": 0.35, "releaseS": 0.9},
+      "spectrum": {"partials": 2, "harmonicLevelsDb": [0.0, -35.8], "microFmCents": 2.0, "course": {"flickerDb": 3.0, "flickerHz": 8}},
+      "excitation": {"amount": 1, "weightsFit": [0.2, 0.2, 0.6], "blend": [0, 0.6], "weightSpread": 0.1, "mixing": "commonPhase"},
+      "noise": {"level": 0.024, "color": "pink", "bandLimited": true, "bandQuality": 1.0, "bandRatio": 1.5, "bandOrder": 3, "followsPitch": true},
+      "variation": {"durationPercent": 12, "pitchSemitones": 0.5, "glidePercent": 15, "attackPercent": 40, "releasePercent": 40, "harmonicTiltDb": 2}
+    },
+    {
+      "id": "pulse_high",
+      "contour": {"baseHz": 21, "durationS": 1.0, "jitter": 0.002, "points": [[0, 4.98, "exponential"], [0.6, 0.68, "exponential"], [1, 0.0, "linear"]]},
+      "envelope": {"attackS": 0.35, "releaseS": 0.9},
+      "spectrum": {"partials": 2, "harmonicLevelsDb": [0.0, -35.8], "microFmCents": 2.0, "course": {"flickerDb": 3.0, "flickerHz": 8}},
+      "excitation": {"amount": 1, "weightsFit": [0.2, 0.2, 0.6], "blend": [0, 0.6], "weightSpread": 0.1, "mixing": "commonPhase"},
+      "noise": {"level": 0.024, "color": "pink", "bandLimited": true, "bandQuality": 1.0, "bandRatio": 1.5, "bandOrder": 3, "followsPitch": true},
+      "second": {"contour": {"baseHz": 130, "durationS": 1.0, "jitter": 0.004, "points": [[0, 0.39, "linear"], [1, -0.27, "linear"]]}, "spectrum": {"partials": 1, "microFmCents": 3}, "levelDb": -14},
+      "variation": {"durationPercent": 12, "pitchSemitones": 0.5, "glidePercent": 15, "attackPercent": 40, "releasePercent": 40, "harmonicTiltDb": 2}
+    },
+    {
+      "id": "chorus_pulse",
+      "contour": {"baseHz": 50, "durationS": 0.1, "jitter": 0.006, "points": [[0, 3.72, "exponential"], [0.4, 0.34, "exponential"], [1, -1.07, "linear"]]},
+      "envelope": {"attackS": 0.02, "releaseS": 0.07},
+      "spectrum": {"harmonicLevelsDb": [0], "partials": 1},
+      "excitation": {"amount": 1, "weightsFit": [0.2, 0.2, 0.6], "blend": [0, 0.6], "weightSpread": 0.1, "mixing": "commonPhase"},
+      "noise": {"level": 0.15, "color": "pink", "bandLimited": true, "bandQuality": 1.0, "bandRatio": 1.0, "bandOrder": 3, "followsPitch": true},
+      "variation": {"durationPercent": 10, "pitchSemitones": 0.7, "glidePercent": 15, "attackPercent": 40, "releasePercent": 40, "harmonicTiltDb": 3}
+    },
+    {
+      "id": "call_40",
+      "contour": {"baseHz": 54.772255750516614, "durationS": 0.7, "jitter": 0.003, "points": [[0, 5.44, "exponential"], [0.45, 0.0, "exponential"], [1, -5.44, "linear"]]},
+      "envelope": {"attackS": 0.21, "releaseS": 0.3},
+      "spectrum": {"partials": 1, "harmonicLevelsDb": [0.0], "course": {"flickerDb": 3.0, "flickerHz": 8}},
+      "excitation": {"amount": 1, "weightsFit": [0.2, 0.2, 0.6], "blend": [0, 0.6], "weightSpread": 0.1, "mixing": "commonPhase"},
+      "noise": {"level": 0.06, "color": "pink", "bandLimited": true, "bandQuality": 0.8, "bandRatio": 1.5, "bandOrder": 3, "followsPitch": true},
+      "variation": {"durationPercent": 15, "pitchSemitones": 1.5, "glidePercent": 15, "attackPercent": 40, "releasePercent": 40, "harmonicTiltDb": 3}
+    },
+    {
+      "id": "sei_down",
+      "contour": {"baseHz": 66, "durationS": 1.4, "jitter": 0.003, "points": [[0, 7.19, "exponential"], [0.4, 0.0, "exponential"], [1, -10.02, "linear"]]},
+      "envelope": {"attackS": 0.35, "releaseS": 0.3},
+      "spectrum": {"harmonicLevelsDb": [0, -50, -16], "partials": 3, "course": {"overtonesDb": [[0, 0], [0.25, 0], [0.5, -14], [0.65, -40]], "flickerDb": 3, "flickerHz": 8}},
+      "excitation": {"amount": 1, "weightsFit": [0.2, 0.2, 0.6], "blend": [0, 0.6], "weightSpread": 0.1, "mixing": "commonPhase"},
+      "noise": {"level": 0.06, "color": "pink", "bandLimited": true, "bandQuality": 0.8, "bandRatio": 1.5, "bandOrder": 3, "followsPitch": true},
+      "variation": {"durationPercent": 15, "pitchSemitones": 1.5, "glidePercent": 15, "attackPercent": 40, "releasePercent": 40, "harmonicTiltDb": 3}
+    },
+    {
+      "id": "sei_down_fast",
+      "contour": {"baseHz": 62, "durationS": 1.0, "jitter": 0.003, "points": [[0, 9.93, "exponential"], [0.35, 0.0, "exponential"], [1, -9.41, "linear"]]},
+      "envelope": {"attackS": 0.3, "releaseS": 0.3},
+      "spectrum": {"partials": 1, "harmonicLevelsDb": [0.0], "course": {"flickerDb": 3.0, "flickerHz": 8}},
+      "excitation": {"amount": 1, "weightsFit": [0.2, 0.2, 0.6], "blend": [0, 0.6], "weightSpread": 0.1, "mixing": "commonPhase"},
+      "noise": {"level": 0.06, "color": "pink", "bandLimited": true, "bandQuality": 0.8, "bandRatio": 1.5, "bandOrder": 3, "followsPitch": true},
+      "variation": {"durationPercent": 15, "pitchSemitones": 1.5, "glidePercent": 15, "attackPercent": 40, "releasePercent": 40, "harmonicTiltDb": 3}
+    },
+    {
+      "id": "sei_down_low",
+      "contour": {"baseHz": 85, "durationS": 1.5, "jitter": 0.003, "points": [[0, 7.36, "exponential"], [0.5, 0.0, "exponential"], [1, -8.51, "linear"]]},
+      "envelope": {"attackS": 0.35, "releaseS": 0.3},
+      "spectrum": {"partials": 1, "harmonicLevelsDb": [0.0], "course": {"flickerDb": 3.0, "flickerHz": 8}},
+      "excitation": {"amount": 1, "weightsFit": [0.2, 0.2, 0.6], "blend": [0, 0.6], "weightSpread": 0.1, "mixing": "commonPhase"},
+      "noise": {"level": 0.06, "color": "pink", "bandLimited": true, "bandQuality": 0.8, "bandRatio": 1.5, "bandOrder": 3, "followsPitch": true},
+      "variation": {"durationPercent": 15, "pitchSemitones": 1.5, "glidePercent": 15, "attackPercent": 40, "releasePercent": 40, "harmonicTiltDb": 3}
+    },
+    {
+      "id": "sei_up",
+      "contour": {"baseHz": 60, "durationS": 1.2, "jitter": 0.004, "points": [[0, -3.86, "exponential"], [0.6, 1.65, "exponential"], [1, 7.4, "linear"]]},
+      "envelope": {"attackS": 0.15, "releaseS": 0.2},
+      "spectrum": {"partials": 1, "harmonicLevelsDb": [0.0], "course": {"flickerDb": 3.0, "flickerHz": 8}},
+      "excitation": {"amount": 1, "weightsFit": [0.2, 0.2, 0.6], "blend": [0, 0.6], "weightSpread": 0.1, "mixing": "commonPhase"},
+      "noise": {"level": 0.06, "color": "pink", "bandLimited": true, "bandQuality": 0.8, "bandRatio": 1.5, "bandOrder": 3, "followsPitch": true},
+      "variation": {"durationPercent": 20, "pitchSemitones": 2.0, "glidePercent": 20, "attackPercent": 40, "releasePercent": 40, "harmonicTiltDb": 3}
+    },
+    {
+      "id": "sei_growl",
+      "contour": {"baseHz": 52, "durationS": 1.5, "jitter": 0.015, "points": [[0, -1.39, "bezier"], [0.4, 1.28, "bezier"], [1, -2.89, "exponential"]]},
+      "envelope": {"attackS": 0.15, "releaseS": 0.3},
+      "spectrum": {"partials": 1, "harmonicLevelsDb": [0.0], "course": {"flickerDb": 3.0, "flickerHz": 8}},
+      "excitation": {"amount": 1, "weightsFit": [0.2, 0.2, 0.6], "blend": [0, 0.6], "weightSpread": 0.1, "mixing": "commonPhase"},
+      "noise": {"level": 0.06, "color": "pink", "bandLimited": true, "bandQuality": 0.8, "bandRatio": 1.5, "bandOrder": 3, "followsPitch": true},
+      "pulse": {"rateHz": 11, "shape": 0.5, "depth": 0.6},
+      "variation": {"durationPercent": 25, "pitchSemitones": 2.0, "glidePercent": 30, "attackPercent": 40, "releasePercent": 40, "harmonicTiltDb": 3}
+    }
+  ],
+  "phrases": [
+    {"id": "singlets", "units": ["pulse_20", "pulse_20", "pulse_20"], "gapsS": [7.0, 7.6]},
+    {"id": "doublets", "units": ["pulse_backbeat", "pulse_20"], "gapsS": [4.4, 4.9]},
+    {"id": "backbeat", "units": ["pulse_20", "pulse_20", "pulse_backbeat"], "gapsS": [6.0, 6.5]},
+    { "id": "chorus", "chain": {
+        "start": [{"unit": "pulse_20", "weight": 2}, {"unit": "pulse_high", "weight": 1}],
+        "next": {
+          "pulse_20": [{"unit": "pulse_20", "weight": 2}, {"unit": "pulse_high", "weight": 2}, {"unit": "pulse_backbeat", "weight": 1}],
+          "pulse_high": [{"unit": "pulse_20", "weight": 2}, {"unit": "pulse_high", "weight": 1}],
+          "pulse_backbeat": [{"unit": "pulse_20", "weight": 1}]
+        },
+        "end": {"first": 0, "rise": 0.08}
+      }, "gapsS": [1.0, 3.2] },
+    { "id": "fast_chorus", "chain": {
+        "start": [{"unit": "chorus_pulse", "weight": 1}],
+        "next": {
+          "chorus_pulse": [{"unit": "chorus_pulse", "weight": 1}]
+        },
+        "end": {"first": 0, "rise": 0.015}
+      }, "gapsS": [0.42, 0.56] },
+    { "id": "forty", "chain": {
+        "start": [{"unit": "call_40", "weight": 1}],
+        "next": {
+          "call_40": [{"unit": "call_40", "weight": 1}]
+        },
+        "end": {"first": 0.15, "rise": 0.2}
+      }, "gapsS": [1.5, 4.0] },
+    { "id": "sei_pairs", "chain": {
+        "start": [{"unit": "sei_down", "weight": 2}, {"unit": "sei_down_low", "weight": 1}],
+        "next": {
+          "sei_down": [{"unit": "sei_down", "weight": 2}, {"unit": "sei_down_low", "weight": 1}],
+          "sei_down_low": [{"unit": "sei_down", "weight": 1}]
+        },
+        "end": {"first": 0, "rise": 0.4}
+      }, "gapsS": [2.4, 3.2] },
+    { "id": "sei_series", "chain": {
+        "start": [{"unit": "sei_down_fast", "weight": 1}],
+        "next": {
+          "sei_down_fast": [{"unit": "sei_down_fast", "weight": 6}, {"unit": "sei_down", "weight": 1}],
+          "sei_down": [{"unit": "sei_down_fast", "weight": 1}]
+        },
+        "end": {"first": 0, "rise": 0.1}
+      }, "gapsS": [2.0, 3.8] },
+    {"id": "sei_calls", "units": [{"choose": [{"unit": "sei_up", "weight": 1}, {"unit": "sei_growl", "weight": 1}]}, {"choose": [{"unit": "sei_growl", "weight": 1}, {"unit": "sei_down", "weight": 2}]}], "gapsS": [0.8, 2.5]}
+  ],
+  "themes": [
+    {"id": "singlets", "phrase": "singlets", "repeat": [1, 2]},
+    {"id": "doublets", "phrase": "doublets", "repeat": [2, 4]},
+    {"id": "backbeat", "phrase": "backbeat", "repeat": [1, 2]},
+    {"id": "chorus", "phrase": "chorus", "repeat": [1, 1]},
+    {"id": "fast_chorus", "phrase": "fast_chorus", "repeat": [1, 1]},
+    {"id": "forty", "phrase": "forty", "repeat": [1, 1]},
+    {"id": "sei_pairs", "phrase": "sei_pairs", "repeat": [1, 1]},
+    {"id": "sei_series", "phrase": "sei_series", "repeat": [1, 1]},
+    {"id": "sei_calls", "phrase": "sei_calls", "repeat": [1, 1]}
+  ],
+  "song": {
+    "order": ["singlets", "doublets", "sei_pairs", "backbeat", "chorus", "sei_series", "fast_chorus", "doublets", "forty", "singlets", "sei_calls"],
+    "stayProbability": 0.25,
+    "pauseS": [4, 12],
+    "pauseLog": {"medianS": 6.0, "sigma": 0.4}
+  },
+  "environment": {"reverbS": 6.0, "noiseBed": 0.0, "noiseColor": "brown", "distance": 0.4}
+}

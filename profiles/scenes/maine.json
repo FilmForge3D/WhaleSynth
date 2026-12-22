@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "maine",
+  "name": "Herbststurm vor Maine",
+  "seed": 27,
+  "levelDb": 0,
+  "groups": [
+    {"profile": "right", "count": 2, "distance": 0.25},
+    {"profile": "fin", "count": 2, "distance": 0.6},
+    {"profile": "minke", "count": 1, "distance": 0.4},
+    {"profile": "humpback", "count": 1, "distance": 0.85}
+  ],
+  "controls": {"whales": 0.6, "ocean": 0.55, "bubbles": 0.5, "wind": 0.5, "activity": 0.5, "weather": 0.8},
+  "microphones": {
+    "fadeS": 0.6,
+    "water": {"on": true, "ambienceDb": 0},
+    "air": {"on": true, "ambienceDb": 0}
+  }
+}

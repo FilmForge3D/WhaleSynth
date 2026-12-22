@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 190" width="440" height="190"><title>Bedienelemente: Regler aus/halb/an, Knopf aus/an, Tab aktiv/inaktiv</title>
+<defs>
+<clipPath id="clip-track"><rect x="0" y="7" width="120" height="10" rx="5"/></clipPath>
+<clipPath id="clip-button"><rect x="0" y="0" width="90" height="30" rx="8"/></clipPath>
+<clipPath id="clip-tab"><path d="M0 28 L0 8 Q0 0 8 0 L82 0 Q90 0 90 8 L90 28 Z"/></clipPath>
+</defs>
+<g id="slider-off" transform="translate(10 10)" data-pivot="12 12">
+<rect id="track" x="0" y="7" width="120" height="10" rx="5" fill="#0a3348"/>
+<rect x="0" y="7" width="120" height="3" fill="#f2ead2" fill-opacity=".07" clip-path="url(#clip-track)"/>
+<circle id="thumb" cx="9" cy="12" r="9" fill="#3d5266"/>
+</g>
+<g id="slider-half" transform="translate(150 10)" data-pivot="60 12">
+<rect x="0" y="7" width="120" height="10" rx="5" fill="#0a3348"/>
+<rect x="0" y="7" width="120" height="3" fill="#f2ead2" fill-opacity=".07" clip-path="url(#clip-track)"/>
+<rect id="fill" x="0" y="7" width="60" height="10" rx="5" fill="#f2ead2"/>
+<circle id="thumb" cx="60" cy="12" r="9" fill="#f2ead2"/>
+</g>
+<g id="slider-on" transform="translate(290 10)" data-pivot="108 12">
+<rect x="0" y="7" width="120" height="10" rx="5" fill="#0a3348"/>
+<rect x="0" y="7" width="120" height="3" fill="#f2ead2" fill-opacity=".07" clip-path="url(#clip-track)"/>
+<rect id="fill" x="0" y="7" width="120" height="10" rx="5" fill="#f2ead2"/>
+<circle id="thumb" cx="111" cy="12" r="9" fill="#f2ead2"/>
+</g>
+<g id="button-off" transform="translate(10 70)">
+<rect width="90" height="30" rx="8" fill="#0a3348"/>
+<rect width="90" height="9" fill="#f2ead2" fill-opacity=".08" clip-path="url(#clip-button)"/>
+</g>
+<g id="button-on" transform="translate(130 70)">
+<rect width="90" height="30" rx="8" fill="#f2ead2"/>
+<rect y="21" width="90" height="9" fill="#14202e" fill-opacity=".1" clip-path="url(#clip-button)"/>
+</g>
+<g id="tab-inactive" transform="translate(10 130)">
+<path d="M0 28 L0 8 Q0 0 8 0 L82 0 Q90 0 90 8 L90 28 Z" fill="#0a3348"/>
+<rect width="90" height="8" fill="#f2ead2" fill-opacity=".07" clip-path="url(#clip-tab)"/>
+</g>
+<g id="tab-active" transform="translate(130 130)">
+<path d="M0 28 L0 8 Q0 0 8 0 L82 0 Q90 0 90 8 L90 28 Z" fill="#f2ead2"/>
+</g>
+</svg>

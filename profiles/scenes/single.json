@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "single",
+  "name": "Ein einzelner Wal",
+  "seed": 13,
+  "levelDb": 0,
+  "groups": [
+    {"profile": "humpback", "count": 1, "distance": 0.35}
+  ],
+  "controls": {"whales": 0.5, "ocean": 0.5, "bubbles": 0.5, "wind": 0.4, "activity": 0.5},
+  "microphones": {
+    "fadeS": 0.6,
+    "water": {"on": true, "ambienceDb": 0},
+    "air": {"on": false, "ambienceDb": 0}
+  }
+}

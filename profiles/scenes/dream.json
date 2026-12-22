@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "dream",
+  "name": "Traumgewässer",
+  "seed": 31,
+  "levelDb": 0,
+  "groups": [
+    {"profile": "crystal", "count": 2, "distance": 0.3},
+    {"profile": "sfx_drift", "count": 2, "distance": 0.5},
+    {"profile": "sfx_vast", "count": 1, "distance": 0.8},
+    {"profile": "star", "count": 1, "distance": 0.6},
+    {"profile": "helium", "count": 1, "distance": 0.35}
+  ],
+  "controls": {"whales": 0.5, "ocean": 0.4, "bubbles": 0.5, "wind": 0.3, "activity": 0.5, "weather": 0},
+  "microphones": {
+    "fadeS": 0.6,
+    "water": {"on": true, "ambienceDb": 0},
+    "air": {"on": true, "ambienceDb": 0}
+  }
+}

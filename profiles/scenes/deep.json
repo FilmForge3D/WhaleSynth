@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "deep",
+  "name": "Tiefsee",
+  "seed": 28,
+  "levelDb": 6,
+  "groups": [
+    {"profile": "sperm", "count": 2, "distance": 0.3},
+    {"profile": "beaked", "count": 3, "distance": 0.5},
+    {"profile": "blue", "count": 1, "distance": 0.9}
+  ],
+  "controls": {"whales": 0.5, "ocean": 0.3, "bubbles": 0.15, "wind": 0, "activity": 0.45, "weather": 0},
+  "microphones": {
+    "fadeS": 0.6,
+    "water": {"on": true, "ambienceDb": 0},
+    "air": {"on": true, "ambienceDb": 0}
+  }
+}

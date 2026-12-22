@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "id": "sperm",
+  "name": "Pottwal",
+  "category": "toothed",
+  "groupDistance": 0.14,
+  "displayDepthM": 850,
+  "species": {
+    "pitchRangeHz": [100, 20000],
+    "audibleOctaves": 0,
+    "defaults": {
+      "contour": {"baseHz": 100, "points": [[0, 0, "linear"], [1, 0, "linear"]]},
+      "spectrum": {"partials": 1, "tiltDbPerOctave": -12.0, "subHalf": 0.0},
+      "envelope": {"attackS": 0.0, "releaseS": 0.05},
+      "noise": {"level": 0.0},
+      "pulse": {"depth": 0.0},
+      "formants": {"amount": 0.0}
+    }
+  },
+  "units": [
+    {
+      "id": "coda_4r",
+      "contour": {"baseHz": 100, "durationS": 0.75, "points": [[0, 0, "linear"], [1, 0, "linear"]]},
+      "clicks": {"codaS": [0.255, 0.19, 0.182], "codaRepeat": false, "jitter": 0.03, "centreHz": 3100, "lengthS": 0.0009, "pulses": 3, "pulseIntervalS": 0.0045, "pulseDecay": 0.4, "levelDb": -10, "levelSpreadDb": 3},
+      "variation": {"durationPercent": 5}
+    },
+    {
+      "id": "coda_5r",
+      "contour": {"baseHz": 100, "durationS": 1.0, "points": [[0, 0, "linear"], [1, 0, "linear"]]},
+      "clicks": {"codaS": [0.2, 0.2, 0.2, 0.2], "codaRepeat": false, "jitter": 0.03, "centreHz": 3100, "lengthS": 0.0009, "pulses": 3, "pulseIntervalS": 0.0045, "pulseDecay": 0.4, "levelDb": -10, "levelSpreadDb": 3},
+      "variation": {"durationPercent": 5}
+    },
+    {
+      "id": "coda_1p1p3",
+      "contour": {"baseHz": 100, "durationS": 1.1, "points": [[0, 0, "linear"], [1, 0, "linear"]]},
+      "clicks": {"codaS": [0.36, 0.36, 0.11, 0.11], "codaRepeat": false, "jitter": 0.03, "centreHz": 3100, "lengthS": 0.0009, "pulses": 3, "pulseIntervalS": 0.0045, "pulseDecay": 0.4, "levelDb": -10, "levelSpreadDb": 3},
+      "variation": {"durationPercent": 5}
+    },
+    {
+      "id": "coda_2p3",
+      "contour": {"baseHz": 100, "durationS": 0.85, "points": [[0, 0, "linear"], [1, 0, "linear"]]},
+      "clicks": {"codaS": [0.3, 0.12, 0.12, 0.12], "codaRepeat": false, "jitter": 0.03, "centreHz": 3100, "lengthS": 0.0009, "pulses": 3, "pulseIntervalS": 0.0045, "pulseDecay": 0.4, "levelDb": -10, "levelSpreadDb": 3},
+      "variation": {"durationPercent": 5}
+    },
+    {
+      "id": "usual_clicks",
+      "contour": {"baseHz": 100, "durationS": 4.0, "points": [[0, 0, "linear"], [1, 0, "linear"]]},
+      "clicks": {"rateHz": 2.0, "rateEndHz": 2.2, "jitter": 0.08, "centreHz": 4500, "lengthS": 0.0005, "pulses": 3, "pulseIntervalS": 0.0045, "pulseDecay": 0.45, "levelDb": -8},
+      "variation": {"durationPercent": 30}
+    },
+    {
+      "id": "approach",
+      "contour": {"baseHz": 100, "durationS": 6.0, "points": [[0, 0, "linear"], [1, 0, "linear"]]},
+      "clicks": {"rateHz": 2.5, "rateEndHz": 40, "jitter": 0.05, "centreHz": 4500, "lengthS": 0.0005, "pulses": 2, "pulseIntervalS": 0.0045, "pulseDecay": 0.4, "levelDb": -9},
+      "variation": {"durationPercent": 25}
+    },
+    {
+      "id": "creak",
+      "contour": {"baseHz": 100, "durationS": 5.0, "points": [[0, 0, "linear"], [1, 0, "linear"]]},
+      "clicks": {"rateHz": 55, "rateEndHz": 70, "jitter": 0.04, "centreHz": 4500, "lengthS": 0.00045, "pulses": 2, "pulseIntervalS": 0.0045, "pulseDecay": 0.35, "levelDb": -11},
+      "variation": {"durationPercent": 35}
+    },
+    {
+      "id": "clang",
+      "contour": {"baseHz": 100, "durationS": 6.5, "points": [[0, 0, "linear"], [1, 0, "linear"]]},
+      "clicks": {"rateHz": 0.16, "jitter": 0.1, "centreHz": 1800, "lengthS": 0.004, "pulses": 5, "pulseIntervalS": 0.006, "pulseDecay": 0.65, "levelDb": -6},
+      "variation": {"durationPercent": 20}
+    },
+    {
+      "id": "coda_wave",
+      "contour": {"baseHz": 2900, "durationS": 0.24, "jitter": 0.01, "points": [[0, -5.18, "bezier"], [0.32, 0.47, "bezier"], [0.5, -0.12, "bezier"], [0.65, 0.53, "bezier"], [1, 4.68, "exponential"]]},
+      "envelope": {"attackS": 0.03, "releaseS": 0.04},
+      "spectrum": {"partials": 24, "harmonicLevelsDb": [0], "microFmCents": 20.0, "course": {"levelDb": [[0, -14], [0.3, -8], [1, -12]]}},
+      "excitation": {"amount": 1, "weightsFit": [0.85, 0, 0.15], "blend": [0, 0], "weightSpread": 0.1, "mixing": "sum", "weightsEqual": [0.85, 0, 0.15]},
+      "noise": {"level": 0.18, "color": "pink", "bandLimited": true, "bandQuality": 1.5, "bandRatio": 1.0, "bandOrder": 3, "followsPitch": true},
+      "variation": {"durationPercent": 15, "pitchSemitones": 1.5, "glidePercent": 20, "attackPercent": 40, "releasePercent": 40, "harmonicTiltDb": 3}
+    }
+  ],
+  "phrases": [
+    {"id": "codas_4r", "units": ["coda_4r", "coda_4r"], "gapsS": [1.2, 2.5]},
+    {"id": "coda_wave", "units": ["coda_4r", "coda_wave"], "gapsS": [0.03, 0.2]},
+    {"id": "codas_mixed", "units": [{"choose": [{"unit": "coda_5r", "weight": 2}, {"unit": "coda_1p1p3", "weight": 1}]}, {"choose": [{"unit": "coda_5r", "weight": 1}, {"unit": "coda_2p3", "weight": 1}, {"unit": "coda_4r", "weight": 1}]}], "gapsS": [0.8, 2.0]},
+    {"id": "foraging", "units": ["usual_clicks", "approach", "creak", "usual_clicks"], "gapsS": [0.1, 0.6]},
+    {"id": "clangs", "units": ["clang", "clang"], "gapsS": [0.0, 1.0]}
+  ],
+  "themes": [
+    {"id": "codas_4r", "phrase": "codas_4r", "repeat": [2, 4]},
+    {"id": "coda_wave", "phrase": "coda_wave", "repeat": [1, 1]},
+    {"id": "codas_mixed", "phrase": "codas_mixed", "repeat": [2, 3]},
+    {"id": "foraging", "phrase": "foraging", "repeat": [1, 2]},
+    {"id": "clangs", "phrase": "clangs", "repeat": [1, 2]}
+  ],
+  "song": {
+    "order": ["foraging", "codas_4r", "coda_wave", "foraging", "codas_mixed", "clangs", "foraging", "codas_mixed"],
+    "stayProbability": 0.2,
+    "pauseS": [1, 6],
+    "pauseLog": {"medianS": 3.0, "sigma": 0.6}
+  },
+  "environment": {"reverbS": 3, "noiseBed": 0.0, "noiseColor": "pink", "distance": 0.4}
+}

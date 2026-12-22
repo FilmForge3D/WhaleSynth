@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 270" width="240" height="270"><title>Forschungsboot mit Gittermast; Hydrofon-Kabel als eigene Gruppe</title>
+<defs>
+<clipPath id="clip-hull"><path d="M12 97 L150 98 C184 97 212 90 236 79 C230 100 220 122 206 142 L34 142 C24 134 16 116 12 97 Z"/></clipPath>
+<clipPath id="clip-house"><path d="M58 99 L58 76 L166 76 L170 99 Z"/></clipPath>
+<clipPath id="clip-bridge"><path d="M94 77 L94 45 L150 45 L158 77 Z"/></clipPath>
+</defs>
+<g id="hydrophone-cable" data-pivot="44 124">
+<path id="cable" d="M44 124 C38 154 50 184 45 214 C42 234 45 250 44 262" fill="none" stroke="#a9bcc9" stroke-width="2.4" stroke-linecap="round"/>
+</g>
+<g id="boat" data-pivot="120 120">
+<g id="mast" data-pivot="118 46" fill="none" stroke="#3d5266" stroke-linecap="round" stroke-linejoin="round">
+<path d="M108 48 L115 12 M128 48 L121 12" stroke-width="2.6"/>
+<path d="M109.5 40 L125 30 M126.5 40 L111 30 M112 26 L122.5 20 M124 26 L113.5 20" stroke-width="1.3"/>
+<path d="M140 47 L146 14 M100 47 L97 22" stroke-width="1.2"/>
+<path id="radar" d="M109 12 L109 8 C109 5 112 3 118 3 C124 3 127 5 127 8 L127 12 Z" fill="#f2ead2" stroke="#14202e" stroke-opacity=".32" stroke-width="1.6"/>
+</g>
+<g id="cabin">
+<path d="M94 77 L94 45 L150 45 L158 77 Z" fill="#f2ead2"/>
+<g clip-path="url(#clip-bridge)" fill="#14202e">
+<path fill-opacity=".09" d="M90 68 L162 68 L162 80 L90 80 Z"/>
+<path fill-opacity=".16" d="M90 44 L162 44 L162 49 L90 49 Z"/>
+<path fill-opacity=".85" d="M100 53 L113 53 L113 64 L100 64 Z M117 53 L130 53 L130 64 L117 64 Z M134 53 L147.5 53 L150.5 64 L134 64 Z"/>
+</g>
+<path d="M94 77 L94 45 L150 45 L158 77 Z" fill="none" stroke="#14202e" stroke-opacity=".32" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M58 99 L58 76 L166 76 L170 99 Z" fill="#d9d6c6"/>
+<g clip-path="url(#clip-house)" fill="#14202e">
+<path fill-opacity=".09" d="M50 89 L180 89 L180 104 L50 104 Z"/>
+<g fill-opacity=".7"><circle cx="76" cy="85" r="3.2"/><circle cx="92" cy="85" r="3.2"/><circle cx="140" cy="85" r="3.2"/><circle cx="155" cy="85" r="3.2"/></g>
+<path fill-opacity=".22" d="M108 80 L122 80 L122 104 L108 104 Z"/>
+</g>
+<path d="M58 99 L58 76 L166 76 L170 99 Z" fill="none" stroke="#14202e" stroke-opacity=".32" stroke-width="1.6" stroke-linejoin="round"/>
+</g>
+<g id="rail" fill="none" stroke="#c9d3d6" stroke-width="1.3" stroke-linecap="round">
+<path d="M172 86 C194 84 214 78 231 70 M176 97 L175 86 M192 95 L191 84 M208 90 L207 80 M222 85 L220 75 M233 80 L231 70"/>
+<path d="M18 85 L56 85 M19 98 L18 85 M32 98 L32 85 M45 98 L45 85"/>
+</g>
+<g id="davit" fill="none" stroke="#3d5266" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M34 100 L34 74 L22 68"/></g>
+<g id="hull">
+<path d="M12 97 L150 98 C184 97 212 90 236 79 C230 100 220 122 206 142 L34 142 C24 134 16 116 12 97 Z" fill="#3d5266"/>
+<g clip-path="url(#clip-hull)">
+<g fill="#f2ead2" fill-opacity=".1">
+<path d="M0 70 L240 70 L240 112 C160 122 80 120 0 120 Z"/>
+<path d="M0 70 L240 70 L240 98 C160 112 80 109 0 109 Z"/>
+</g>
+<path id="stripe" fill="#f2ead2" d="M0 98 L150 99 C186 98 214 91 240 79 L240 85 C214 97 186 104 150 105 L0 104 Z"/>
+</g>
+<path d="M12 97 L150 98 C184 97 212 90 236 79 C230 100 220 122 206 142 L34 142 C24 134 16 116 12 97 Z" fill="none" stroke="#14202e" stroke-opacity=".32" stroke-width="1.6" stroke-linejoin="round"/>
+</g>
+</g>
+</svg>

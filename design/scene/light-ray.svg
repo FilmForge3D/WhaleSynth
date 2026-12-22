@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 400" width="120" height="400"><title>Lichtstrahl</title>
+<g id="light-ray" data-pivot="57 0">
+<path id="ray-outer" fill="#f2ead2" fill-opacity=".05" d="M40 0 L74 0 L114 400 L10 400 Z"/>
+<path id="ray-inner" fill="#f2ead2" fill-opacity=".03" d="M52 0 L62 0 L74 400 L48 400 Z"/>
+</g>
+</svg>

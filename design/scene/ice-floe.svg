@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 96" width="240" height="96"><title>Treibende Eisscholle; Liegeflaeche etwa auf Hoehe 30, Wasserlinie etwa auf Hoehe 46</title>
+<defs><clipPath id="clip-floe"><path d="M8 40 L20 27 L46 23 L70 25 L104 21 L150 23 L186 20 L214 26 L232 38 L222 52 L204 58 L196 74 L168 82 L140 78 L112 88 L84 80 L58 82 L44 66 L22 58 Z"/></clipPath></defs>
+<g id="floe" data-pivot="120 46">
+<path d="M8 40 L20 27 L46 23 L70 25 L104 21 L150 23 L186 20 L214 26 L232 38 L222 52 L204 58 L196 74 L168 82 L140 78 L112 88 L84 80 L58 82 L44 66 L22 58 Z" fill="#c9d3d6"/>
+<g clip-path="url(#clip-floe)">
+<path id="underwater" fill="#a9bcc9" d="M0 47 C50 51 90 45 130 49 C170 52 210 46 240 48 L240 96 L0 96 Z"/>
+<path fill="#6f8796" fill-opacity=".45" d="M0 63 C50 68 90 62 130 67 C170 70 210 62 240 64 L240 96 L0 96 Z"/>
+<path id="snow" fill="#f2ead2" d="M0 10 L240 10 L240 37 C214 34 200 40 176 36 C150 33 136 40 108 36 C80 33 60 39 38 35 C24 33 12 40 0 40 Z"/>
+<path fill="none" stroke="#14202e" stroke-opacity=".18" stroke-width="1" stroke-linecap="round" d="M62 37 L66 46 L61 54 M158 36 L153 44 L157 52 M204 38 L200 46"/>
+</g>
+<path d="M8 40 L20 27 L46 23 L70 25 L104 21 L150 23 L186 20 L214 26 L232 38 L222 52 L204 58 L196 74 L168 82 L140 78 L112 88 L84 80 L58 82 L44 66 L22 58 Z" fill="none" stroke="#14202e" stroke-opacity=".32" stroke-width="1.6" stroke-linejoin="round"/>
+</g>
+</svg>

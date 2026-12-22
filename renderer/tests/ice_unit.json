@@ -1,0 +1,39 @@
+{
+  "id": "ice_crackle",
+  "contour": {
+    "baseHz": 100,
+    "durationS": 3
+  },
+  "clicks": {
+    "rateHz": 2,
+    "rateEndHz": 40,
+    "jitter": 0.85,
+    "centreHz": 2600,
+    "centreSpread": 1.3,
+    "levelSpreadDb": 22,
+    "lengthS": 0.0005,
+    "levelDb": -17
+  },
+  "body": {
+    "baseHz": 1500,
+    "bendSemitones": 5,
+    "dryLevel": 0.5,
+    "modes": [
+      [
+        1,
+        1.1,
+        0
+      ],
+      [
+        2.32,
+        0.6,
+        -3
+      ],
+      [
+        4.25,
+        0.35,
+        -6
+      ]
+    ]
+  }
+}

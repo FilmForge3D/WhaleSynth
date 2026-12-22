@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "hawaii",
+  "name": "Hawaii im Winter",
+  "seed": 25,
+  "levelDb": 0,
+  "groups": [
+    {"profile": "humpback", "count": 2, "distance": 0.25},
+    {"profile": "humpback", "count": 1, "distance": 0.75},
+    {"profile": "dolphin", "count": 3, "distance": 0.12},
+    {"profile": "pilot", "count": 2, "distance": 0.5}
+  ],
+  "controls": {"whales": 0.5, "ocean": 0.45, "bubbles": 0.45, "wind": 0.3, "activity": 0.6, "weather": 0},
+  "microphones": {
+    "fadeS": 0.6,
+    "water": {"on": true, "ambienceDb": 0},
+    "air": {"on": true, "ambienceDb": 0}
+  }
+}

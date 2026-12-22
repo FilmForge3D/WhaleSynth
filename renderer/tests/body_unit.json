@@ -1,0 +1,6 @@
+{
+  "id": "struck_glass",
+  "contour": { "baseHz": 100, "durationS": 1.5 },
+  "clicks": { "rateHz": 3, "centreHz": 1500, "lengthS": 0.001, "levelDb": -12 },
+  "body": { "baseHz": 1200, "modes": [[1, 1.5, 0], [2.32, 1, -4], [4.25, 0.6, -8]] }
+}

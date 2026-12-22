@@ -1,0 +1,7 @@
+# Build output and personal presets
+build/
+CMakeUserPresets.json
+
+# Downloaded tools
+.tools/
+

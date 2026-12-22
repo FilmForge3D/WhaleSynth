@@ -1,0 +1,53 @@
+WALSYNTH AUTOPLAYER
+Walgesang, der sich nie wiederholt
+
+Alle Klänge entstehen beim Abspielen. Es sind keine Aufnahmen enthalten.
+
+
+STARTEN
+
+Windows: ZIP entpacken und "Walsynth Autoplayer.exe" starten. Eine
+Installation ist nicht nötig. Das Programm ist nicht signiert, deshalb kann
+Windows beim ersten Start warnen: "Weitere Informationen", dann "Trotzdem
+ausführen".
+
+Linux: Archiv entpacken und "Walsynth Autoplayer" starten.
+
+Das Ausgabegerät wählst du oben unter "Audio".
+Tiefe Wale (Blauwal, Finnwal) brauchen Kopfhörer oder gute Lautsprecher.
+
+
+BEDIENEN
+
+Szene wählen      Menü oben links. Dieselbe Szene noch einmal wählen setzt
+                  sie zurück.
+Tier hinzufügen   Aus dem Regal in die Szene ziehen. Links ist nah am Boot,
+                  rechts weit weg. Höchstens zwölf Tiere.
+Tier verschieben  Ziehen.
+Tier entfernen    Über den Rand hinausziehen oder ins Regal zurück.
+Tier stumm        Anklicken. Noch einmal klicken hebt es auf.
+Art zurückrufen   Kleiner Pfeil in der Kachel. Zehn Sekunden lang lässt es
+                  sich dort rückgängig machen.
+Mikrofone         Das Hydrophon hört unter Wasser, das Luft-Mikro darüber.
+                  Anklicken schaltet sie aus und ein.
+Regler            "Szene" bestimmt, was geschieht, "Lautstärke", wie laut
+                  es ist. Doppelklick stellt auf den Ausgangswert.
+Nur Bild          Knopf oben rechts füllt das Fenster, F11 den Bildschirm,
+                  Esc führt zurück.
+Eigene Szene      "Speichern", Namen eintippen, Enter. Löschen steht ganz
+                  unten im Szenenmenü.
+
+Eigene Szenen liegen unter Windows in %APPDATA%\Walsynth\Szenen, eine Datei
+je Szene. Sie lassen sich kopieren und weitergeben.
+
+
+ENTFERNEN
+
+Den entpackten Ordner löschen. Einstellungen und eigene Szenen liegen unter
+Windows in %APPDATA%\Walsynth.
+
+
+LIZENZ
+
+AGPL-3.0-or-later, siehe LICENSE.txt. Lizenzen der verwendeten Bibliotheken
+stehen im Ordner "licenses".

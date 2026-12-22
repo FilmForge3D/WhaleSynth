@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "upper_air",
+  "name": "Obere Atmosphäre",
+  "seed": 14,
+  "levelDb": 0,
+  "groups": [
+    {"profile": "helium", "count": 2, "distance": 0.2},
+    {"profile": "star", "count": 1, "distance": 0.6}
+  ],
+  "controls": {"whales": 0.5, "ocean": 0.5, "bubbles": 0, "wind": 0.6, "activity": 0.5},
+  "microphones": {
+    "fadeS": 0.6,
+    "water": {"on": false, "ambienceDb": 0},
+    "air": {"on": true, "ambienceDb": 0}
+  }
+}

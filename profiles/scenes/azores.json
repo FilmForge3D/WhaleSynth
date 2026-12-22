@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "azores",
+  "name": "Azoren",
+  "seed": 24,
+  "levelDb": 4,
+  "groups": [
+    {"profile": "sperm", "count": 3, "distance": 0.45},
+    {"profile": "dolphin", "count": 4, "distance": 0.12},
+    {"profile": "pilot", "count": 3, "distance": 0.3},
+    {"profile": "fin", "count": 1, "distance": 0.85}
+  ],
+  "controls": {"whales": 0.5, "ocean": 0.5, "bubbles": 0.4, "wind": 0.35, "activity": 0.55, "weather": 0},
+  "microphones": {
+    "fadeS": 0.6,
+    "water": {"on": true, "ambienceDb": 0},
+    "air": {"on": true, "ambienceDb": 0}
+  }
+}
